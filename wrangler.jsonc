@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "madhuigroup",
+  "compatibility_date": "2026-06-26",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "main": ".open-next/worker.js",
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "workers_dev": false
+  // NOTE: Supabase URL and anon key have been moved out of this file.
+  // Set them as Cloudflare Worker secrets via:
+  //   wrangler secret put NEXT_PUBLIC_SUPABASE_URL
+  //   wrangler secret put NEXT_PUBLIC_SUPABASE_ANON_KEY
+  // Or add them to the Cloudflare dashboard under Workers -> Settings -> Variables
+}

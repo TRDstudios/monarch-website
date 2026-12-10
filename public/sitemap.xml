@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://madhuigroup.com/</loc>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://madhuigroup.com/home/herob.webp</image:loc>
+      <image:title>Monarch by Madhu Group — luxury residential towers and entrance gate</image:title>
+      <image:caption>Monarch by Madhu Group, Mangalagiri — 567 Vaastu-friendly apartments across 5 acres with four towers and 75% open spaces</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://madhuigroup.com/projects/satavahana.webp</image:loc>
+      <image:title>Satavahana Tower at Monarch by Madhu Group</image:title>
+      <image:caption>One of the four residential towers at Monarch by Madhu Group, Mangalagiri, Andhra Pradesh</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://madhuigroup.com/projects</loc>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://madhuigroup.com/home/hero1.webp</image:loc>
+      <image:title>Monarch by Madhu Group entrance and towers</image:title>
+      <image:caption>Amenities, floor plans, and tower details for Monarch by Madhu Group</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://madhuigroup.com/gallery</loc>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://madhuigroup.com/home/hero1.webp</image:loc>
+      <image:title>Monarch by Madhu Group photo gallery</image:title>
+      <image:caption>Photos of Monarch by Madhu Group's architecture, amenities, and interiors</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://madhuigroup.com/ourstory</loc>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://madhuigroup.com/home/hero1.webp</image:loc>
+      <image:title>Madhu Group's story and legacy</image:title>
+      <image:caption>Madhu Group's 30-year legacy building residential, commercial, and hospitality developments in South India</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://madhuigroup.com/contactus</loc>
+    <lastmod>2026-09-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://madhuigroup.com/privacy</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://madhuigroup.com/terms</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://madhuigroup.com/cookies</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://madhuigroup.com/helpcenter</loc>
+    <lastmod>2026-08-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

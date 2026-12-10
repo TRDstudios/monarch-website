@@ -1,0 +1,519 @@
+@import "tailwindcss";
+
+/* Root layout defense against horizontal overflow. <body> is a flex
+   column (min-h-full flex flex-col, in app/layout.js) for the sticky
+   footer -- but React Fragments (used as the return type of most
+   pages) don't render a wrapping DOM node, so each page's own
+   top-level <section> ends up as a DIRECT flex item of <body>. Flex
+   items default to min-width: auto, which floors their width at their
+   content's min-content size -- so a single un-shrinkable row (e.g. a
+   horizontally-scrollable tab/filter bar with several long labels)
+   can silently force the ENTIRE page wider than the viewport, even
+   though that row has its own overflow-x-auto and scrolls correctly
+   in isolation. min-width: 0 here overrides that automatic sizing on
+   every direct child of body, so nothing can widen the page itself;
+   overflow-x: clip on html/body is a second, redundant safety net
+   in case something still slips through. Real internal scroll areas
+   (overflow-x-auto tab bars, the marquee, etc.) are unaffected -- this
+   only stops the outer page from growing, not inner scroll regions
+   from working.
+*/
+html,
+body {
+  overflow-x: clip;
+}
+
+body > * {
+  min-width: 0;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+
+  /* BRAND COLORS */
+  --primary-color: #0f1238;
+  --secondary-color: #ffffff;
+  --accent-color: #BA934B;
+  --text-dark-color: #212529;
+
+  /* BLOG SPECIFIC COLORS */
+  --blog-bg: #fde8e4;
+  --blog-accent: #4a3e8e;
+  --dark-blue: #1a2b49;
+  --button: #0f1238;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-btn: var(--button);
+
+  /* BRAND UTILITIES */
+  --color-primary: var(--primary-color);
+  --color-secondary: var(--secondary-color);
+  --color-accent: var(--accent-color);
+  --color-nav-text: var(--text-dark-color);
+
+  /* BLOG UTILITIES */
+  --color-blog-bg: var(--blog-bg);
+  --color-blog-accent: var(--blog-accent);
+  --color-dark-blue: var(--dark-blue);
+
+  /* ✅ LINK THE NEXT.JS VARIABLE TO TAILWIND */
+  --font-heading: var(--font-host-grotesk);
+  --font-sans: var(--font-host-grotesk);
+  --font-goudy: var(--font-host-grotesk);
+  --font-pt-mono: var(--font-ptMono);
+
+  /* BREAKPOINTS */
+  --breakpoint-xs: 320px;
+  --breakpoint-sm: 425px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1440px;
+  --breakpoint-2xl: 2560px;
+}
+
+@theme {
+  /* font-goudy utility now renders Host Grotesk, matching the real design
+     file (get_design_context confirmed zero serif usage anywhere in it).
+     Remapped here rather than renaming the class across 15 component
+     files, so every existing usage picks up the change automatically. */
+  --font-goudy: var(--font-host-grotesk);
+  --font-host-grotesk: var(--font-host-grotesk);
+}
+
+/* Dark mode intentionally not applied — Monarch by Madhu Group is a light-only luxury brand.
+   Remove this block if dark mode support is desired in future. */
+/*
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+*/
+
+.font-ptMono {
+  font-family: var(--font-pt-mono);
+}
+
+.font-goudy {
+  font-family: var(--font-host-grotesk);
+}
+
+/* ✅ GLOBAL TAG STYLES */
+/* Matches the real Figma design, which uses Host Grotesk for every heading level */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-host-grotesk);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-host-grotesk), sans-serif;
+  @apply antialiased;
+}
+
+[data-aos="flip-left"] {
+  transform: perspective(2500px) rotateY(90deg);
+}
+
+[data-aos="flip-left"].aos-animate {
+  transform: perspective(2500px) rotateY(0);
+}
+
+select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%236B2D6D' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  background-size: 18px;
+}
+.perspective {
+  perspective: 1000px;
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+
+/* Hero/page-header heading -- the one main title per page (PageBanner's
+   h1 on every secondary page, Home's Hero h2). Matches the real design
+   spec exactly: Host Grotesk, 600 (SemiBold), 100% line-height, 0
+   letter-spacing, centered. Deliberately separate from .common-heading
+   (700 weight, left-aligned, used for section titles throughout the
+   site) rather than changing that shared class -- this spec is
+   specifically for the one hero/header title per page, not every
+   section heading. Font-size culminates at exactly 62px at lg+,
+   matching the spec's literal value; smaller breakpoints below that
+   are a proportional scale down since the spec gives one size with no
+   responsive guidance. */
+.hero-heading {
+  font-family: var(--font-host-grotesk);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+  text-align: center;
+  margin-top: 0;
+  font-size: 32px;
+  padding-bottom:20px;
+}
+
+/* Use on inner-page banners whose title should begin at the image edge. */
+.hero-heading.hero-heading--start {
+  text-align: left;
+}
+
+/* Home has a wider editorial title than the inner page headers.  The
+   deliberate line break in Hero.jsx locks the desktop composition to two
+   lines while this fluid size keeps it readable on every viewport. */
+.hero-heading.home-hero-heading {
+  font-size: clamp(34px, 4.3vw, 62px);
+  line-height: 1.03;
+}
+
+@media (min-width: 640px) {
+  .hero-heading {
+    font-size: 40px;
+  }
+}
+
+@media (min-width: 768px) {
+  .hero-heading {
+    font-size: 50px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero-heading {
+    font-size: 62px;
+  }
+}
+
+.common-heading {
+ margin-top: 0px;
+  font-size: 32px;
+  line-height: 1.05;
+  color: #2b2b2b;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .common-heading {
+    font-size: 42px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .common-heading {
+    font-size: 42px;
+  }
+}
+
+/* Reusable section-title scale -- smaller than .common-heading, for the
+   compact section headings used across Home and Our Story (verified
+   against the real design reference: "What makes a home worth
+   choosing?", "Homes that fit the way you live.", "Specifications of
+   Project", etc). Prefer this over one-off text-[Npx] combinations. */
+.section-heading {
+  margin-top: 0px;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #2b2b2b;
+  font-weight: 700;
+}
+
+@media (min-width: 640px) {
+  .section-heading {
+    font-size: 24px;
+  }
+}
+
+@media (min-width: 768px) {
+  .section-heading {
+    font-size: 36px;
+    line-height: 1.1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-heading {
+    font-size: 42px;
+  }
+}
+
+/* Reusable section body/description text -- pairs with .common-heading.
+   Verified against the real design reference across multiple pages
+   (Our Story, Home). Use instead of one-off text-[Npx] combinations so
+   copy sizing stays consistent and maintainable site-wide. */
+.section-subtext {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #2b2b2b;
+}
+
+@media (min-width: 640px) {
+  .section-subtext {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 768px) {
+  .section-subtext {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-subtext {
+    font-size: 18px;
+  }
+}
+
+/* Reusable modal heading/subtext -- shared scale across every popup
+   (Gallery lightbox, Brochure request, Call request) instead of each
+   modal picking its own ad-hoc size. */
+.modal-heading {
+  margin-top: 0px;
+  font-size: 18px;
+  line-height: 1.2;
+  color: #2b2b2b;
+  font-weight: 700;
+}
+
+@media (min-width: 640px) {
+  .modal-heading {
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 768px) {
+  .modal-heading {
+    font-size: 28px;
+  }
+}
+
+.modal-subtext {
+  font-size: 10px;
+  line-height: 1.5;
+  color: #6b6b6b;
+}
+
+@media (min-width: 640px) {
+  .modal-subtext {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 768px) {
+  .modal-subtext {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+/* Reusable persistent two-column split (42/58) that does NOT collapse
+   to a single column on narrow screens -- the real design keeps these
+   side-by-side at every width (stat grids beside images, form beside
+   content, etc). Use this instead of re-deriving the same
+   grid-cols-[42%_58%] pattern per component. */
+.split-grid {
+  display: grid;
+  grid-template-columns: 42% 58%;
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .split-grid {
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .split-grid {
+    gap: 2.5rem;
+  }
+}
+
+/* Reusable compact pill button -- the small gray rounded action button
+   used next to section headings site-wide ("Explore Amenities", "View
+   Gallery", "See all towers", etc). */
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  border-radius: 10px;
+  background: #f0f0f0;
+  color: #0F1238;
+  font-weight: 500;
+  font-size: 11px;
+  padding: 0.375rem 0.625rem;
+  transition: background-color 0.2s ease;
+}
+
+@media (min-width: 640px) {
+  .pill-btn {
+    font-size: 11px;
+    padding: 18px 36px;
+  }
+}
+
+@media (min-width: 768px) {
+  .pill-btn {
+    font-size: 20px;
+     padding: 18px 36px;
+  }
+}
+
+.pill-btn:hover {
+  background: #e5e5e5;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 20px;              /* Gap BETWEEN the two sets */
+  animation: marquee 30s linear infinite;
+  will-change: transform;
+}
+
+.marquee-group {
+  display: flex;
+  gap: 20px;              /* Gap BETWEEN cards */
+  flex-shrink: 0;
+}
+
+.marquee-group > * {
+  flex-shrink: 0;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Pause on hover */
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* Pause while touching on mobile */
+.marquee-track:active {
+  animation-play-state: paused;
+}
+
+/* Legal page content (Privacy, Terms, Cookies, Help Center) */
+.legal-content h2 {
+  font-family: var(--font-host-grotesk);
+  font-size: 26px;
+  line-height: 1.3;
+  color: var(--primary-color);
+  margin-top: 40px;
+  margin-bottom: 12px;
+}
+
+.legal-content h2:first-child {
+  margin-top: 0;
+}
+
+.legal-content h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-dark-color);
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.legal-content ul,
+.legal-content ol {
+  padding-left: 22px;
+  margin: 12px 0;
+}
+
+.legal-content ul {
+  list-style-type: disc;
+}
+
+.legal-content ol {
+  list-style-type: decimal;
+}
+
+.legal-content li {
+  margin-bottom: 8px;
+}
+
+.legal-content a {
+  color: var(--primary-color);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.legal-content a:hover {
+  color: var(--accent-color);
+}
+
+.legal-content strong {
+  color: var(--text-dark-color);
+  font-weight: 600;
+}
+
+/* Hero headline entrance -- CSS-only, intentionally not framer-motion.
+   This is the page's LCP element: Lighthouse only counts it as
+   "rendered" once it reaches its final visible state, so animating
+   its opacity via framer-motion (initial opacity:0, animated via JS
+   after hydration) was directly inflating LCP by ~3.3s -- the browser
+   has to download+parse+execute the JS bundle and hydrate before the
+   text can even start becoming visible. A CSS animation starts as
+   soon as the stylesheet is parsed, independent of JS/hydration, so
+   LCP is no longer gated on the client bundle. Same visual motion
+   (fade + slight upward slide) and timing as the previous framer-motion
+   version (duration 1.1s, 0.3s delay, matching ease curve).
+   animation-fill-mode: both keeps the element at its 0% (invisible)
+   state before the animation starts (equivalent to the old `initial`)
+   and holds the 100% (final, visible) state after it ends. */
+@keyframes heroHeadlineIn {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-headline-in {
+  animation: heroHeadlineIn 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-headline-in {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}

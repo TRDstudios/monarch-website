@@ -1,0 +1,56 @@
+# Monarch by Madhu Group — robots.txt
+# https://madhuigroup.com
+
+User-agent: *
+Allow: /
+
+# Block CI/dev build artefacts if accidentally exposed
+Disallow: /.open-next/
+Disallow: /api/
+
+# ── Google ──────────────────────────────────────────────────────────────────
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# ── OpenAI / ChatGPT ────────────────────────────────────────────────────────
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# ── Anthropic Claude ────────────────────────────────────────────────────────
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# ── Perplexity ──────────────────────────────────────────────────────────────
+User-agent: PerplexityBot
+Allow: /
+
+# ── Microsoft Bing / Copilot ────────────────────────────────────────────────
+User-agent: Bingbot
+Allow: /
+
+# ── Meta AI ─────────────────────────────────────────────────────────────────
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# ── Apple ───────────────────────────────────────────────────────────────────
+User-agent: Applebot
+Allow: /
+
+# ── Amazon ──────────────────────────────────────────────────────────────────
+User-agent: Amazonbot
+Allow: /
+
+# ── xAI Grok ────────────────────────────────────────────────────────────────
+User-agent: xAI-Bot
+Allow: /
+
+Sitemap: https://madhuigroup.com/sitemap.xml

@@ -1,0 +1,41 @@
+# Cloudflare-native cache headers for static assets, served directly by the
+# Assets binding (wrangler.jsonc) at the edge -- independent of whether the
+# Worker's own request handling (next.config.mjs's headers()) processes every
+# static asset request. Long-lived + immutable is safe here because every
+# filename in /_next/static/ is content-hashed by the build, and every image
+# in this repo is referenced by its literal filename with no query-string
+# cache-busting -- if an image is ever replaced, it should be given a new
+# filename, not the same name with different bytes underneath.
+
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.avif
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.png
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.jpg
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.jpeg
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.svg
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.ico
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.woff
+  Cache-Control: public, max-age=31536000, immutable
+
+/*.ttf
+  Cache-Control: public, max-age=31536000, immutable

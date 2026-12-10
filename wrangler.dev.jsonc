@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Dev worker — deployed on every push to `develop`
+  // Worker name must differ from prod so they coexist on the same account
+  "name": "madhuigroup-dev",
+  "compatibility_date": "2026-06-26",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true
+  },
+  "main": ".open-next/worker.js",
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  // workers_dev: true so it gets a *.workers.dev preview URL
+  "workers_dev": true,
+  "vars": {
+    // Values here are overridden at build time by the GitHub Actions secrets
+    // DEV_SUPABASE_URL and DEV_SUPABASE_ANON_KEY.
+    // Leave placeholders so local `wrangler dev` still works.
+    "NEXT_PUBLIC_SUPABASE_URL": "",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": ""
+  }
+}
