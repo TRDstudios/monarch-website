@@ -3,19 +3,19 @@ import ClientPage from "./Clientpage";
 
 export const metadata = {
   title: "Contact Us",
-  description: "Get in touch with Monarch by Madhu Group — schedule a site visit, request a callback, or ask about our 567 luxury apartments in Mangalagiri, Andhra Pradesh.",
-  alternates: { canonical: "https://madhuigroup.com/contactus" },
+  description: "Get in touch with Monarch — schedule a site visit, request a callback, or ask about our 567 luxury apartments in Mangalagiri, Andhra Pradesh.",
+  alternates: { canonical: "https://livingatmonarch.com/contactus" },
   openGraph: {
     type: "website",
-    url: "https://madhuigroup.com/contactus",
-    title: "Contact Us | Monarch by Madhu Group",
-    description: "Get in touch with Monarch by Madhu Group — schedule a site visit, request a callback, or ask about our 567 luxury apartments in Mangalagiri, Andhra Pradesh.",
-    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch by Madhu Group" }],
+    url: "https://livingatmonarch.com/contactus",
+    title: "Contact Us | Monarch",
+    description: "Get in touch with Monarch — schedule a site visit, request a callback, or ask about our 567 luxury apartments in Mangalagiri, Andhra Pradesh.",
+    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Contact Us | Monarch by Madhu Group",
-    description: "Get in touch with Monarch by Madhu Group — schedule a site visit, request a callback, or ask about our 567 luxury apartments in Mangalagiri, Andhra Pradesh.",
+    title: "Contact Us | Monarch",
+    description: "Get in touch with Monarch — schedule a site visit, request a callback, or ask about our 567 luxury apartments in Mangalagiri, Andhra Pradesh.",
     images: ["/home/madhu-group-entrance-hero.webp"],
   },
 };
@@ -24,8 +24,8 @@ const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
   itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://madhuigroup.com" },
-    { "@type": "ListItem", position: 2, name: "Contact Us", item: "https://madhuigroup.com/contactus" },
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://livingatmonarch.com" },
+    { "@type": "ListItem", position: 2, name: "Contact Us", item: "https://livingatmonarch.com/contactus" },
   ],
 };
 
@@ -48,7 +48,7 @@ const faqPageJsonLd = {
       name: "Can I view different floor plans?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Monarch by Madhu Group offers a range of floor plans across its four towers. Explore the available layouts, carpet areas, and configurations on our Amenities page, or contact our team and they'll walk you through the options.",
+        text: "Yes. Monarch offers a range of floor plans across its four towers. Explore the available layouts, carpet areas, and configurations on our Amenities page, or contact our team and they'll walk you through the options.",
       },
     },
     {
@@ -64,15 +64,15 @@ const faqPageJsonLd = {
       name: "Who can I contact for further assistance?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Our team is happy to help by phone, email, or in person during office hours. You'll find our contact details on the Contact Us page. Reach out with questions about the project, amenities, floor plans, or anything else related to Monarch by Madhu Group.",
+        text: "Our team is happy to help by phone, email, or in person during office hours. You'll find our contact details on the Contact Us page. Reach out with questions about the project, amenities, floor plans, or anything else related to Monarch.",
       },
     },
     {
       "@type": "Question",
-      name: "Is Monarch by Madhu Group RERA registered?",
+      name: "Is Monarch RERA registered?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Monarch by Madhu Group is developed by Madhu Group, a developer with 30 years of legacy in Andhra Pradesh and Telangana. RERA registration details are displayed on this website and can be independently verified on the relevant State RERA authority's website.",
+        text: "Yes. Monarch is being developed, a developer with 30 years of legacy in Andhra Pradesh and Telangana. RERA registration details are displayed on this website and can be independently verified on the relevant State RERA authority's website.",
       },
     },
   ],
