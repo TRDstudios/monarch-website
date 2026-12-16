@@ -85,7 +85,7 @@ export default function TermsPage() {
       <h2>5. Intellectual Property</h2>
       <p>
         All content on this Website, including text, graphics, logos, images, floor plans, videos, and the Monarch
-        and Monarch names and marks, is the property of Monarch or its licensors and is protected under
+        and marks, is the property of Monarch or its licensors and is protected under
         applicable intellectual property laws. No right, title, or interest in any such content is transferred to
         you by virtue of accessing the Website.
       </p>
@@ -148,5 +148,5 @@ export default function TermsPage() {
       </p>
     </LegalPageLayout>
   );
-  
+
 }
