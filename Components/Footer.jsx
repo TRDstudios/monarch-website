@@ -29,7 +29,7 @@ const footerLinks = {
 
 const socialLinks = [
   { href: "https://www.facebook.com/living8Monarch", icon: RiFacebookBoxLine, label: "Facebook" },
-  { href: "https://www.instagram.com/", icon: FiInstagram, label: "Instagram" },
+  { href: "https://www.instagram.com/livingatmonarch/", icon: FiInstagram, label: "Instagram" },
 
 ];
 
