@@ -3,19 +3,19 @@ import LegalPageLayout from "@/Components/LegalPageLayout";
 export const metadata = {
   title: "Terms & Conditions",
   description:
-    "Terms and conditions governing the use of the Monarch by Madhu Group website and your enquiries regarding the Project.",
-  alternates: { canonical: "https://madhuigroup.com/terms" },
+    "Terms and conditions governing the use of the Monarch website and your enquiries regarding the Project.",
+  alternates: { canonical: "https://livingatmonarch.com/terms" },
   openGraph: {
     type: "website",
-    url: "https://madhuigroup.com/terms",
-    title: "Terms & Conditions | Monarch by Madhu Group",
-    description: "Terms and conditions governing the use of the Monarch by Madhu Group website and your enquiries regarding the Project.",
-    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch by Madhu Group" }],
+    url: "https://livingatmonarch.com/terms",
+    title: "Terms & Conditions | Monarch",
+    description: "Terms and conditions governing the use of the Monarch website and your enquiries regarding the Project.",
+    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Terms & Conditions | Monarch by Madhu Group",
-    description: "Terms and conditions governing the use of the Monarch by Madhu Group website and your enquiries regarding the Project.",
+    title: "Terms & Conditions | Monarch",
+    description: "Terms and conditions governing the use of the Monarch website and your enquiries regarding the Project.",
     images: ["/home/madhu-group-entrance-hero.webp"],
   },
 };
@@ -25,7 +25,7 @@ export default function TermsPage() {
     <LegalPageLayout title="Terms & Conditions" badge="Legal" lastUpdated="24 August 2026">
       <p>
         These Terms & Conditions (&quot;Terms&quot;) govern your access to and use of this website (the &quot;Website&quot;) operated by
-        Madhu Group (&quot;Madhu Group&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) in connection with Monarch by Madhu Group (&quot;Monarch&quot;, &quot;the
+        Monarch (&quot;Monarch&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) in connection with Monarch (&quot;Monarch&quot;, &quot;the
         Project&quot;), located at NH-16, Opp. Happy Resorts, Atmakur, Mangalagiri, Andhra Pradesh. By accessing or using
         the Website, you agree to be bound by these Terms. If you do not agree, please do not use the Website.
       </p>
@@ -42,7 +42,7 @@ export default function TermsPage() {
         No booking, reservation, or sale of any unit shall be deemed to have taken place merely on the basis of any
         information provided on this Website, any enquiry submitted through it, or any discussion with our sales
         team. A binding transaction shall arise only upon execution of a formal Agreement for Sale/Allotment Letter
-        between the purchaser and Madhu Group, in accordance with applicable law, following payment of the
+        between the purchaser and Monarch, in accordance with applicable law, following payment of the
         prescribed booking amount and completion of due diligence.
       </p>
 
@@ -85,7 +85,7 @@ export default function TermsPage() {
       <h2>5. Intellectual Property</h2>
       <p>
         All content on this Website, including text, graphics, logos, images, floor plans, videos, and the Monarch
-        and Madhu Group names and marks, is the property of Madhu Group or its licensors and is protected under
+        and Monarch names and marks, is the property of Monarch or its licensors and is protected under
         applicable intellectual property laws. No right, title, or interest in any such content is transferred to
         you by virtue of accessing the Website.
       </p>
@@ -94,7 +94,7 @@ export default function TermsPage() {
       <p>
         The Website may reference or link to third-party websites, social media platforms, or channel partners. We
         do not control and are not responsible for the content, accuracy, or practices of any third-party website.
-        Any dealings you have with a channel partner or broker are between you and that party; Madhu Group is not
+        Any dealings you have with a channel partner or broker are between you and that party; Monarch is not
         responsible for representations made by a channel partner that are inconsistent with the Agreement for Sale
         or applicable RERA disclosures.
       </p>
@@ -108,7 +108,7 @@ export default function TermsPage() {
 
       <h2>8. Limitation of Liability</h2>
       <p>
-        To the maximum extent permitted by applicable law, Madhu Group shall not be liable for any direct, indirect,
+        To the maximum extent permitted by applicable law, Monarch shall not be liable for any direct, indirect,
         incidental, special, consequential, or punitive damages arising out of or in connection with your access to
         or use of, or inability to access or use, the Website, or any reliance placed on information contained on
         it, other than as expressly set out in a duly executed Agreement for Sale. Nothing in these Terms limits any
@@ -117,7 +117,7 @@ export default function TermsPage() {
 
       <h2>9. Indemnity</h2>
       <p>
-        You agree to indemnify and hold harmless Madhu Group, its directors, employees, and agents from and against
+        You agree to indemnify and hold harmless Monarch, its directors, employees, and agents from and against
         any claims, losses, liabilities, and expenses (including reasonable legal fees) arising out of your breach of
         these Terms or your misuse of the Website.
       </p>
@@ -141,10 +141,10 @@ export default function TermsPage() {
         For questions regarding these Terms, please contact us at:
       </p>
       <p>
-        Madhu Group<br />
-        Monarch by Madhu Group<br />
+        Monarch<br />
         NH-16, Opp. Happy Resorts, Atmakur, Mangalagiri, Andhra Pradesh<br />
-        Email: <a href="mailto:sales@madhuigroup.com">sales@madhuigroup.com</a>
+        Email: <a href="mailto:sales1@livingatmonarch.com">sales@livingatmonarch.com</a><br />
+        <a href="mailto:sales2@livingatmonarch.com">sales2@livingatmonarch.com</a>
       </p>
     </LegalPageLayout>
   );
