@@ -28,9 +28,9 @@ export default function ProjectsClientPage() {
     <>
 
       <PageBanner title="A home extends beyond its four walls" bgImage="/home/hero1.webp" bgImageMobile="/home/hero1-mobile.webp" />
-     
+  
       <PageDescription
-        description="Spread across 4.9 acres in Mangalagiri, Monarch by Madhu Group brings together 567 residences across four thoughtfully planned towers, creating a community where homes and open spaces exist in balance."
+        description="Spread across 4.9 acres in Mangalagiri, Monarch brings together 567 residences across four thoughtfully planned towers, creating a community where homes and open spaces exist in balance."
       />
          <Clubhouse/>
       <FourTowers />

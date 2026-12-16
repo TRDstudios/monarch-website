@@ -22,7 +22,6 @@ export const metadata = {
     images: ["/home/madhu-group-entrance-hero.webp"],
   },
 };
-
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
