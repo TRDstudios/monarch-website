@@ -2,19 +2,19 @@ import LegalPageLayout from "@/Components/LegalPageLayout";
 
 export const metadata = {
   title: "Help Center",
-  description: "Answers to common questions about Monarch by Madhu Group, plus how to reach our sales team.",
-  alternates: { canonical: "https://madhuigroup.com/helpcenter" },
+  description: "Answers to common questions about Monarch, plus how to reach our sales team.",
+  alternates: { canonical: "https://livingatmonarch.com/helpcenter" },
   openGraph: {
     type: "website",
-    url: "https://madhuigroup.com/helpcenter",
-    title: "Help Center | Monarch by Madhu Group",
-    description: "Answers to common questions about Monarch by Madhu Group, plus how to reach our sales team.",
-    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch by Madhu Group" }],
+    url: "https://livingatmonarch.com/helpcenter",
+    title: "Help Center | Monarch",
+    description: "Answers to common questions about Monarch, plus how to reach our sales team.",
+    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Help Center | Monarch by Madhu Group",
-    description: "Answers to common questions about Monarch by Madhu Group, plus how to reach our sales team.",
+    title: "Help Center | Monarch",
+    description: "Answers to common questions about Monarch, plus how to reach our sales team.",
     images: ["/home/madhu-group-entrance-hero.webp"],
   },
 };
@@ -29,7 +29,7 @@ const faqs = [
     a: "Typically, you will need a government-issued photo ID (such as Aadhaar or passport), PAN card, and address proof. Our sales team will share the complete list of documents required for booking and, separately, for home loan processing if applicable.",
   },
   {
-    q: "Is Monarch by Madhu Group RERA registered?",
+    q: "Is Monarch RERA registered?",
     a: "Yes. RERA registration details for the Project are displayed on our website and marketing materials. You can independently verify the registration and project status on the relevant State RERA authority's website using the registration number provided.",
   },
   {
@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "How do I get in touch with a complaint or after-sales query?",
-    a: "For any complaint, service request, or after-sales query, please write to us at sales@madhuigroup.com or call our sales team during business hours. We aim to acknowledge all queries promptly and resolve them as quickly as possible.",
+    a: "For any complaint, service request, or after-sales query, please write to us at sales1@livingatmonarch.com,sales2@livingatmonarch.com or call our sales team during business hours. We aim to acknowledge all queries promptly and resolve them as quickly as possible.",
   },
 ];
 
@@ -70,10 +70,9 @@ export default function HelpCenterPage() {
       <h2>Still Need Help?</h2>
       <p>Our sales team is happy to help with anything not covered above.</p>
       <p>
-        Madhu Group<br />
-        Monarch by Madhu Group<br />
+        Monarch<br />
         NH-16, Opp. Happy Resorts, Atmakur, Mangalagiri, Andhra Pradesh<br />
-        Email: <a href="mailto:sales@madhuigroup.com">sales@madhuigroup.com</a><br />
+        Email: <a href="mailto:sales1@livingatmonarch.com">sales1@livingatmonarch.com</a>, <a href="mailto:sales2@livingatmonarch.com">sales2@livingatmonarch.com</a><br />
         Hours: Mon&ndash;Sat, 9:00&ndash;18:00 IST
       </p>
 
