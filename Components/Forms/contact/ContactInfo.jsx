@@ -47,14 +47,20 @@ export default function ContactInfo({ onBrochure }) {
       </InfoCard>
 
       <div className="grid grid-cols-2 gap-2.5 md:gap-4">
-        <InfoCard icon={Mail} label="Email" href="mailto:info@livingatmonarch.com">
-          info@livingatmonarch.com
+        <InfoCard icon={Mail} label="Email" href="mailto:sales1@livingatmonarch.com">
+          sales1@livingatmonarch.com
+        </InfoCard>
+        <InfoCard icon={Mail} label="Email" href="mailto:sales2@livingatmonarch.com">
+          sales2@livingatmonarch.com
         </InfoCard>
         <InfoCard icon={Clock3} label="Working Hours">
           Mon–Sat, 10:00AM–6:00PM IST
         </InfoCard>
         <InfoCard icon={Phone} label="Call Center" href="tel:+919885424444">
-          +91 98854 24444
+          +91- 871 271 7222
+        </InfoCard>
+        <InfoCard icon={Phone} label="Call Center" href="tel:+91- 871 271 7333">
+          +91- 871 271 7333
         </InfoCard>
         <InfoCard label="Download Brochure" clickable onClick={onBrochure}>
           Get the full details
