@@ -143,9 +143,10 @@ export default function TermsPage() {
       <p>
         Monarch<br />
         NH-16, Opp. Happy Resorts, Atmakur, Mangalagiri, Andhra Pradesh<br />
-        Email: <a href="mailto:sales1@livingatmonarch.com">sales@livingatmonarch.com</a><br />
+        Email: <a href="mailto:sales1@livingatmonarch.com">sales1@livingatmonarch.com</a><br />
         <a href="mailto:sales2@livingatmonarch.com">sales2@livingatmonarch.com</a>
       </p>
     </LegalPageLayout>
   );
+  
 }
