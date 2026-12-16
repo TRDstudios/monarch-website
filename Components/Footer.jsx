@@ -26,11 +26,13 @@ const footerLinks = {
   ],
 };
 
+
 const socialLinks = [
-  { href: "https://www.facebook.com/", icon: RiFacebookBoxLine, label: "Facebook" },
+  { href: "https://www.facebook.com/living8Monarch", icon: RiFacebookBoxLine, label: "Facebook" },
   { href: "https://www.instagram.com/", icon: FiInstagram, label: "Instagram" },
 
 ];
+
 
 export default function Footer() {
 
@@ -104,7 +106,10 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 pb-4">
           <div className="flex items-center justify-start gap-3">
             <p className="text-white">Follow us on:</p>
-            {socialLinks.map((social) => {
+            
+            {
+            
+            socialLinks.map((social) => {
               const SocialIcon = social.icon;
 
               return (
