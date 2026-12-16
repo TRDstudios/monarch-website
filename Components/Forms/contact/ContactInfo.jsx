@@ -46,12 +46,22 @@ export default function ContactInfo({ onBrochure }) {
       </InfoCard>
 
       <div className="grid grid-cols-2 gap-2.5 md:gap-4">
-        <InfoCard icon={Mail} label="Email" href="mailto:sales1@livingatmonarch.com">
-          sales1@livingatmonarch.com
-        </InfoCard>
-        <InfoCard icon={Mail} label="Email" href="mailto:sales2@livingatmonarch.com">
-          sales2@livingatmonarch.com
-        </InfoCard>
+              <InfoCard icon={Mail} label="Email">
+        <div className="flex flex-col gap-1">
+          <a
+            href="mailto:sales1@livingatmonarch.com"
+            className="hover:underline"
+          >
+            sales1@livingatmonarch.com
+          </a>
+          <a
+            href="mailto:sales2@livingatmonarch.com"
+            className="hover:underline"
+          >
+            sales2@livingatmonarch.com
+          </a>
+        </div>
+      </InfoCard>
         <InfoCard icon={Clock3} label="Working Hours">
           Mon–Sat, 10:00AM–6:00PM IST
         </InfoCard>
