@@ -178,7 +178,7 @@ export default function Navbar() {
               <div className="relative h-[71px] w-[163px]">
                 <Image
                   src="/monacrchlogo.png"
-                  alt="Monarch by Madhu Group Logo"
+                  alt="Monarch Logo"
                   fill
                   priority
                   className="object-contain"
