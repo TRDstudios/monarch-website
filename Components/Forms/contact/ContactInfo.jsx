@@ -34,7 +34,7 @@ function InfoCard({ icon: Icon, label, children, href, onClick, clickable }) {
 
 export default function ContactInfo({ onBrochure }) {
   return (
-    <div className="mt-3 space-y-3 md:mt-2 md:space-y-4">
+    <div className="mt-3 space-y-3 md:mt-2 md:space-y-2">
       <InfoCard icon={Building2} label="Head office">
         Monarch
         <br />
