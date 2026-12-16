@@ -48,7 +48,7 @@ export default function FourTowers() {
           </h2>
 
           <p className="mt-4 md:mt-5 lg:mt-6 text-[#2B2B2B] text-[12px] sm:text-[13px] md:text-[15px] lg:text-[18px] leading-[1.7] md:leading-7">
-            Spread across 4.9 acres in Mangalagiri, Monarch by Madhu Group
+            Spread across 4.9 acres in Mangalagiri, Monarch
             brings together 567 residences across four thoughtfully planned
             towers, creating a community where homes and open spaces exist in
             balance.

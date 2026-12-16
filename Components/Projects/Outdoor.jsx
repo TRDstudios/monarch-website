@@ -170,7 +170,7 @@ export default function OutdoorExperiences() {
             >
               <Image
                 src={item.image}
-                alt={`${item.title} at Monarch by Madhu Group`}
+                alt={`${item.title} at Monarch`}
                 fill
                 sizes="(min-width: 768px) 260px, 220px"
                 className="object-cover transition duration-500 hover:scale-105"

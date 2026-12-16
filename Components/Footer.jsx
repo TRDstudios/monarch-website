@@ -45,14 +45,14 @@ export default function Footer() {
             <div className="w-[250px] mb-4">
               <Image
                 src="/footerlogon.png"
-                alt="Monarch by Madhu Group Logo"
+                alt="Monarch Logo"
                 width={1510}
                 height={400}
                 className="w-full h-auto"
               />
             </div>
             <p className="text-[15px] lg:text-[16px] md:max-w-[250px] leading-[1.6] text-white">
-             Monarch by Madhu Group has 30 years of experience in building communities.
+             Monarch has 30 years of experience in building communities.
             </p>
           </div>
 
@@ -73,18 +73,18 @@ export default function Footer() {
             <p className="text-white  text-[16px] lg:text-[16px]  mb-2">Contact us</p>
             <div className="flex flex-col gap-2 text-[15px] lg:text-base leading-[1.6] text-white">
               <p className="mb-3">
-                Monarch by Madhu Group<br />
+                Monarch<br />
                 Opposite Happy Resorts<br />
                 NH-16, Vijayawada–Guntur Highway<br />
                 Atmakur, Mangalagiri, Andhra Pradesh
               </p>
               <div className="flex items-center gap-3">
                 <Image src="/footericons/mail.png" alt="" width={24} height={24} />
-                <p>sales@madhuigroup.com</p>
+                <p>info@livingatmonarch.com</p>
               </div>
               <div className="flex items-center gap-3">
                 <Image src="/footericons/phone.png" alt="" width={24} height={24} />
-                <p>+91 8712717222</p>
+                <p>+91 98854 24444</p>
               </div>
               <div className="flex items-center gap-3">
                 <Image src="/footericons/clock.png" alt="" width={24} height={24} />
@@ -143,7 +143,7 @@ export default function Footer() {
         <hr className="border-white/30 pt-5" />
         <div className="flex flex-col md:flex-row gap-2 text-center justify-between md:py-5 text-xs md:text-sm lg:text-[20px] text-white">
           <p className="text-left text-white md:text-left">
-         © 2026 Monarch by Madhu Group RERA Registered. All Rights Reserved.
+         © 2026 Monarch RERA Registered. All Rights Reserved.
           </p>
           <p className="text-white">
          Crafted by TRD Studios
