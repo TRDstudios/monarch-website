@@ -3,19 +3,19 @@ import LegalPageLayout from "@/Components/LegalPageLayout";
 export const metadata = {
   title: "Privacy Policy",
   description:
-    "How Madhu Group collects, uses, and protects your personal information when you interact with Monarch by Madhu Group.",
-  alternates: { canonical: "https://madhuigroup.com/privacy" },
+    "How Monarch collects, uses, and protects your personal information when you interact with Monarch.",
+  alternates: { canonical: "https://livingatmonarch.com/privacy" },
   openGraph: {
     type: "website",
-    url: "https://madhuigroup.com/privacy",
-    title: "Privacy Policy | Monarch by Madhu Group",
-    description: "How Madhu Group collects, uses, and protects your personal information when you interact with Monarch by Madhu Group.",
-    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch by Madhu Group" }],
+    url: "https://livingatmonarch.com/privacy",
+    title: "Privacy Policy | Monarch",
+    description: "How Monarch collects, uses, and protects your personal information when you interact with Monarch.",
+    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Privacy Policy | Monarch by Madhu Group",
-    description: "How Madhu Group collects, uses, and protects your personal information when you interact with Monarch by Madhu Group.",
+    title: "Privacy Policy | Monarch",
+    description: "How Monarch collects, uses, and protects your personal information when you interact with Monarch",
     images: ["/home/madhu-group-entrance-hero.webp"],
   },
 };
@@ -24,8 +24,8 @@ export default function PrivacyPolicyPage() {
   return (
     <LegalPageLayout title="Privacy Policy" badge="Legal" lastUpdated="24 August 2026">
       <p>
-        This Privacy Policy explains how Madhu Group (&quot;Madhu Group&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), the developer of Monarch by
-        Madhu Group (&quot;Monarch&quot;, &quot;the Project&quot;), collects, uses, discloses, and safeguards personal information that you
+        This Privacy Policy explains how Monarch (&quot;Monarch&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), the developer of Monarch
+        (&quot;Monarch&quot;, &quot;the Project&quot;), collects, uses, discloses, and safeguards personal information that you
         provide through our website, sales offices, site visits, telephone or WhatsApp enquiries, brochures, and any
         other channel through which we interact with you (together, the &quot;Services&quot;).
       </p>
@@ -63,7 +63,7 @@ export default function PrivacyPolicyPage() {
         <li>Comply with our obligations under the Real Estate (Regulation and Development) Act, 2016 (&quot;RERA&quot;) and
           other applicable law, including maintaining records required to be maintained by a promoter;</li>
         <li>Improve our website, sales process, and customer service;</li>
-        <li>Send you marketing communications about Monarch or other Madhu Group developments, where you have
+        <li>Send you marketing communications about Monarch or other  Monarch developments, where you have
           consented to receive these, and in compliance with applicable telecom and data protection regulations. You
           may opt out of marketing communications at any time using the instructions in Section 6.</li>
       </ul>
@@ -108,7 +108,7 @@ export default function PrivacyPolicyPage() {
         <li>Request access to, or a copy of, the personal information we hold about you;</li>
         <li>Request correction of inaccurate or incomplete information;</li>
         <li>Withdraw consent to marketing communications by writing to us at{" "}
-          <a href="mailto:sales@madhuigroup.com">sales@madhuigroup.com</a> or by using the unsubscribe/opt-out
+          <a href="mailto:sales1@livingatmonarch.com">sales1@livingatmonarch.com</a> ,<a href="mailto:sales2@livingatmonarch.com">sales2@livingatmonarch.com</a>or by using the unsubscribe/opt-out
           instructions in any marketing message we send you;</li>
         <li>Request erasure of your information, subject to our right to retain information we are legally required
           or entitled to keep (for example, records relating to a booking governed by RERA).</li>
@@ -161,10 +161,9 @@ export default function PrivacyPolicyPage() {
         information, please contact us at:
       </p>
       <p>
-        Madhu Group<br />
-        Monarch by Madhu Group<br />
+        Monarch<br />
         NH-16, Opp. Happy Resorts, Atmakur, Mangalagiri, Andhra Pradesh<br />
-        Email: <a href="mailto:sales@madhuigroup.com">sales@madhuigroup.com</a>
+        Email: <a href="mailto:sales1@livingatmonarch.com">sales1@livingatmonarch.com</a>, <a href="mailto:sales2@livingatmonarch.com">sales2@livingatmonarch.com</a>
       </p>
     </LegalPageLayout>
   );
