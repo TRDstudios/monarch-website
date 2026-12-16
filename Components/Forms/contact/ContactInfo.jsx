@@ -1,5 +1,4 @@
 "use client";
-
 import { Building2, Clock3, Mail, Phone } from "lucide-react";
 
 // Card pattern matches Components/Home/GetInTouchSection.jsx's
