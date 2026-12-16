@@ -32,8 +32,6 @@ const socialLinks = [
   { href: "https://www.instagram.com/livingatmonarch/", icon: FiInstagram, label: "Instagram" },
 
 ];
-
-
 export default function Footer() {
 
   return (
