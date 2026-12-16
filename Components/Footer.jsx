@@ -79,9 +79,11 @@ export default function Footer() {
                 Atmakur, Mangalagiri, Andhra Pradesh
               </p>
               <div className="flex items-center gap-3">
-                <Image src="/footericons/mail.png" alt="" width={24} height={24} />
-                <p>sales1@livingatmonarch.com</p>
-                <p>sales2@livingatmonarch.com</p>
+                  <Image src="/footericons/mail.png" alt="" width={24} height={24} />
+                  <div>
+                  <p>sales1@livingatmonarch.com</p>
+                  <p>sales2@livingatmonarch.com</p>
+                  </div>
               </div>
               <div className="flex items-center gap-3">
                 <Image src="/footericons/phone.png" alt="" width={24} height={24} />
