@@ -24,9 +24,7 @@ export default function ProjectsClientPage() {
     setOpenModal(true)
   }
   return (
-
     <>
-
       <PageBanner title="A home extends beyond its four walls" bgImage="/home/hero1.webp" bgImageMobile="/home/hero1-mobile.webp" />
   
       <PageDescription
