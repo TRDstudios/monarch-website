@@ -63,7 +63,7 @@ export default function PrivacyPolicyPage() {
         <li>Comply with our obligations under the Real Estate (Regulation and Development) Act, 2016 (&quot;RERA&quot;) and
           other applicable law, including maintaining records required to be maintained by a promoter;</li>
         <li>Improve our website, sales process, and customer service;</li>
-        <li>Send you marketing communications about Monarch or other  Monarch developments, where you have
+        <li>Send you marketing communications about Monarch, where you have
           consented to receive these, and in compliance with applicable telecom and data protection regulations. You
           may opt out of marketing communications at any time using the instructions in Section 6.</li>
       </ul>
