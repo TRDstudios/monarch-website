@@ -11,7 +11,7 @@ const projects = [
     image: "/home/abln1.webp",
     title: "Experience based design for daily life.",
     description:
-      "With 150+ families already calling our homes their own, Madhu Group excels in construction. Our quality and innovation set us apart. We focus on thoughtful planning and sustainable development. Trust us to build lasting spaces.",
+      "With 150+ families already calling our homes their own, Monarch excels in construction. Our quality and innovation set us apart. We focus on thoughtful planning and sustainable development. Trust us to build lasting spaces.",
   },
   {
     id: 2,
@@ -99,7 +99,7 @@ export default function AboutSection() {
             className="mt-8 sm:mt-10 lg:mt-12"
           >
             <CommonButton2
-              lable="Learn About Madhu Group"
+              lable="Learn About Monarch"
               onclick={handleButtonClick}
             />
           </motion.div>
