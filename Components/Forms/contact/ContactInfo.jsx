@@ -65,12 +65,17 @@ export default function ContactInfo({ onBrochure }) {
         <InfoCard icon={Clock3} label="Working Hours">
           Mon–Sat, 10:00AM–6:00PM IST
         </InfoCard>
-        <InfoCard icon={Phone} label="Call Center" href="tel:+919885424444">
-          +91- 871 271 7222
-        </InfoCard>
-        <InfoCard icon={Phone} label="Call Center" href="tel:+91- 871 271 7333">
-          +91- 871 271 7333
-        </InfoCard>
+         <InfoCard icon={Phone} label="Call Center">
+        <div className="flex flex-wrap items-center gap-2">
+          <a href="tel:+918712717222" className="hover:underline">
+            +91- 871 271 7222
+          </a>
+          <span>/</span>
+          <a href="tel:+918712717333" className="hover:underline">
+            +91- 871 271 7333
+          </a>
+        </div>
+      </InfoCard>
         <InfoCard label="Download Brochure" clickable onClick={onBrochure}>
           Get the full details
         </InfoCard>
