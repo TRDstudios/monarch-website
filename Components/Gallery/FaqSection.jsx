@@ -13,7 +13,7 @@ const faqs = [
   {
     question: "Can I view different floor plans?",
     answer:
-      "Yes. Monarch by Madhu Group offers a range of floor plans across its four towers. Explore the available layouts, carpet areas, and configurations on our Amenities page, or contact our team and they'll walk you through the options.",
+      "Yes. Monarch offers a range of floor plans across its four towers. Explore the available layouts, carpet areas, and configurations on our Amenities page, or contact our team and they'll walk you through the options.",
   },
   {
     question: "Can I get information about pricing and availability?",
@@ -23,14 +23,14 @@ const faqs = [
   {
     question: "Who can I contact for further assistance?",
     answer:
-      "Our team is happy to help by phone, email, or in person during office hours. You'll find our contact details on the Contact Us page. Reach out with questions about the project, amenities, floor plans, or anything else related to Monarch by Madhu Group.",
+      "Our team is happy to help by phone, email, or in person during office hours. You'll find our contact details on the Contact Us page. Reach out with questions about the project, amenities, floor plans, or anything else related to Monarch.",
   },
   {
-    question: "Is Monarch by Madhu Group RERA registered?",
+    question: "Is Monarch RERA registered?",
     answer:
-      "Yes. Monarch by Madhu Group is developed by Madhu Group, a developer with 30 years of legacy in Andhra Pradesh and Telangana. RERA registration details are displayed on this website and can be independently verified on the relevant State RERA authority's website.",
+      "Yes, Monarch is being developed, a developer with 30 years of legacy in Andhra Pradesh and Telangana. RERA registration details are displayed on this website and can be independently verified on the relevant State RERA authority's website.",
   },
-];
+]
 
 const ease = [0.22, 1, 0.36, 1];
 

@@ -117,7 +117,7 @@ export default function MadhuGroupLegacy() {
                 xl:text-[18px]
               "
             >
-              Madhu Group has developed residential, commercial, and
+              Monarch has developed residential, commercial, and
               hospitality projects across South India, focusing on planning,
               execution, and relationships.
             </motion.p>
