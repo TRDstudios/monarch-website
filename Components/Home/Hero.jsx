@@ -88,20 +88,7 @@ export default function Hero() {
                   hero-headline-in rule in globals.css for why. */}
 
               <h2
-                className="
-                  hero-headline-in
-                  max-w-[1150px]
-                  text-[#2B2B2B]
-                  text-[25px]
-                  font-medium
-                  leading-[1.08]
-                  tracking-[-0.035em]
-                  sm:text-[34px]
-                  md:text-[40px]
-                  lg:text-[54px]
-                  xl:text-[58px]
-                "
-              >
+                className="hero-headline-in max-w-[1150px] text-[#2B2B2B]text-[25px] font-medium leading-[1.08] tracking-[-0.035em]sm:text-[34px]md:text-[40px] lg:text-[54px] xl:text-[58px]">
                 <span className="block">
                   Some homes are built for today. Others
                 </span>
