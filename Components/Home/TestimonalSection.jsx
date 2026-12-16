@@ -28,7 +28,7 @@ const testimonials = [
     avatarColor: "#4C3B60",
     image: null,
     testimonial:
-      "Really good experience with the team at Monarch, marketed by Madhu Group. They provided clear information about the project and answered all my questions patiently. The project looks promising for real estate investment in Vijayawada. Overall, a positive experience.",
+      "Really good experience with the team at Monarch. They provided clear information about the project and answered all my questions patiently. The project looks promising for real estate investment in Vijayawada. Overall, a positive experience.",
     rating: 5,
     type: "review",
   },
@@ -40,7 +40,7 @@ const testimonials = [
     avatarColor: "#416B63",
     image: null,
     testimonial:
-      "Really good experience with Monarch by Madhu Group. Everything was nice and well managed, and the staff were friendly and helpful too. Overall, I'm happy with the experience and would definitely recommend it.",
+      "Really good experience with Monarch. Everything was nice and well managed, and the staff were friendly and helpful too. Overall, I'm happy with the experience and would definitely recommend it.",
     rating: 5,
     type: "review",
   },
@@ -54,7 +54,7 @@ const testimonials = [
     avatarColor: "#3F694B",
     image: null,
     testimonial:
-      "Really liked the concept of Monarch Marketed By Madhu Group. The apartments have a modern feel, and the living spaces are designed with comfort in mind. The team was friendly, professional, and answered all my queries patiently.",
+      "Really liked the concept of Monarch. The apartments have a modern feel, and the living spaces are designed with comfort in mind. The team was friendly, professional, and answered all my queries patiently.",
     rating: 5,
     type: "review",
   },
@@ -77,7 +77,7 @@ const testimonials = [
     avatarColor: "#5A4769",
     image: null,
     testimonial:
-      "I appreciate the professionalism of Monarch Marketed By Madhu Group. They delivered exactly what they promised. The gated community, quality construction, and peaceful surroundings make it a wonderful place to live.",
+      "I appreciate the professionalism of Monarch. They delivered exactly what they promised. The gated community, quality construction, and peaceful surroundings make it a wonderful place to live.",
     rating: 5,
     type: "review",
   },
@@ -88,7 +88,7 @@ const testimonials = [
     avatarColor: "#3E5F6A",
     image: null,
     testimonial:
-      "Very good experience with Monarch Marketed By Madhu Group. The flats are beautiful, the neighborhood is peaceful, and the construction quality is excellent. I would definitely recommend this project to anyone looking for a new home in Amaravati or Guntur.",
+      "Very good experience with Monarch. The flats are beautiful, the neighborhood is peaceful, and the construction quality is excellent. I would definitely recommend this project to anyone looking for a new home in Amaravati or Guntur.",
     rating: 5,
     type: "review",
   },

@@ -34,14 +34,14 @@ const contactCards = [
   {
     icon: Headset,
     label: "Call Center",
-    lines: ["+91 8712717222"],
-    href: "tel:+918712717222",
+    lines: ["+91 98854 24444"],
+    href: "tel:+919885424444",
   },
   {
     icon: Mail,
     label: "Email",
-    lines: ["hello@madhuigroup.com"],
-    href: "mailto:hello@madhuigroup.com",
+    lines: [" info@livingatmonarch.com"],
+    href: "mailto:info@livingatmonarch.com",
   },
   {
     icon: Clock3,

@@ -37,7 +37,7 @@ export default function ContactInfo({ onBrochure }) {
   return (
     <div className="mt-6 space-y-3 md:mt-7 md:space-y-4">
       <InfoCard icon={Building2} label="Head office">
-        Monarch by Madhu Group
+        Monarch
         <br />
         Opposite Happy Resorts
         <br />
@@ -47,14 +47,14 @@ export default function ContactInfo({ onBrochure }) {
       </InfoCard>
 
       <div className="grid grid-cols-2 gap-2.5 md:gap-4">
-        <InfoCard icon={Mail} label="Email" href="mailto:hello@madhuigroup.com">
-          hello@madhuigroup.com
+        <InfoCard icon={Mail} label="Email" href="mailto:info@livingatmonarch.com">
+          info@livingatmonarch.com
         </InfoCard>
         <InfoCard icon={Clock3} label="Working Hours">
           Mon–Sat, 10:00AM–6:00PM IST
         </InfoCard>
-        <InfoCard icon={Phone} label="Call Center" href="tel:+918712717222">
-          +91 8712717222
+        <InfoCard icon={Phone} label="Call Center" href="tel:+919885424444">
+          +91 98854 24444
         </InfoCard>
         <InfoCard label="Download Brochure" clickable onClick={onBrochure}>
           Get the full details

@@ -50,7 +50,7 @@ export default function Hero() {
             >
               <Image
                 src="/home/homebanner1.webp"
-                alt="Monarch by Madhu Group luxury residential complex"
+                alt="Monarch luxury residential complex"
                 fill
                 priority
                 quality={90}
