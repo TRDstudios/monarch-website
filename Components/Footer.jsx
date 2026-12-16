@@ -87,7 +87,6 @@ export default function Footer() {
                 <Image src="/footericons/phone.png" alt="" width={24} height={24} />
                 <p>+91- 871 271 7222</p>
                 <p>+91- 871 271 7333</p>
-
               </div>
               <div className="flex items-center gap-3">
                 <Image src="/footericons/clock.png" alt="" width={24} height={24} />
