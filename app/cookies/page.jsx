@@ -2,19 +2,19 @@ import LegalPageLayout from "@/Components/LegalPageLayout";
 
 export const metadata = {
   title: "Cookie Policy",
-  description: "How Madhu Group uses cookies and similar technologies on the Monarch by Madhu Group website.",
-  alternates: { canonical: "https://madhuigroup.com/cookies" },
+  description: "How Monarch uses cookies and similar technologies on the Monarch website.",
+  alternates: { canonical: "https://livingatmonarch.com/cookies" },
   openGraph: {
     type: "website",
-    url: "https://madhuigroup.com/cookies",
-    title: "Cookie Policy | Monarch by Madhu Group",
-    description: "How Madhu Group uses cookies and similar technologies on the Monarch by Madhu Group website.",
-    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch by Madhu Group" }],
+    url: "https://livingatmonarch.com/cookies",
+    title: "Cookie Policy | Monarch",
+    description: "How Monarch uses cookies and similar technologies on the Monarch website.",
+    images: [{ url: "/home/madhu-group-entrance-hero.webp", width: 1200, height: 630, alt: "Monarch" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cookie Policy | Monarch by Madhu Group",
-    description: "How Madhu Group uses cookies and similar technologies on the Monarch by Madhu Group website.",
+    title: "Cookie Policy | Monarch",
+    description: "How Monarch uses cookies and similar technologies on the Monarch website.",
     images: ["/home/madhu-group-entrance-hero.webp"],
   },
 };
@@ -23,8 +23,8 @@ export default function CookiesPage() {
   return (
     <LegalPageLayout title="Cookie Policy" badge="Legal" lastUpdated="24 August 2026">
       <p>
-        This Cookie Policy explains how Madhu Group (&quot;Madhu Group&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) uses cookies and similar
-        technologies on the Monarch by Madhu Group website (the &quot;Website&quot;). It should be read together with our{" "}
+        This Cookie Policy explains how Monarch (&quot;Monarch&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) uses cookies and similar
+        technologies on the Monarch website (the &quot;Website&quot;). It should be read together with our{" "}
         <a href="/privacy">Privacy Policy</a>.
       </p>
 
@@ -82,10 +82,10 @@ export default function CookiesPage() {
         If you have questions about our use of cookies, please contact us at:
       </p>
       <p>
-        Madhu Group<br />
-        Monarch by Madhu Group<br />
+        Monarch<br />
         NH-16, Opp. Happy Resorts, Atmakur, Mangalagiri, Andhra Pradesh<br />
-        Email: <a href="mailto:sales@madhuigroup.com">sales@madhuigroup.com</a>
+        Email: <a href="mailto:sales1@livingatmonarch.com">sales1@livingatmonarch.com</a><br/>
+        <a href="mailto:sales2@livingatmonarch.com">sales2@livingatmonarch.com</a>
       </p>
     </LegalPageLayout>
   );
