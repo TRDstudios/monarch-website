@@ -53,8 +53,8 @@ const jsonLd = {
     {
       "@type": "Organization",
       "@id": "https://madhuigroup.com/#org",
-      name: "Monarch by Madhu Group",
-      alternateName: "Madhu Group — Monarch",
+      name: "Monarch",
+      alternateName: "Monarch",
       url: "https://madhuigroup.com",
       logo: {
         "@type": "ImageObject",
