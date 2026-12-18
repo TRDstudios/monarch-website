@@ -52,13 +52,13 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://madhuigroup.com/#org",
+      "@id": "https://livingatmonarch.com/#org",
       name: "Monarch",
       alternateName: "Monarch",
-      url: "https://madhuigroup.com",
+      url: "https://livingatmonarch.com",
       logo: {
         "@type": "ImageObject",
-        url: "https://madhuigroup.com/madhu-group-logo-navbar.webp",
+        url: "https://livingatmonarch.com/madhu-group-logo-navbar.webp",
       },
       description:
         "Monarch by Madhu Group is a luxury residential development — 567 Vaastu-friendly apartments across 4.9 acres in Mangalagiri, Andhra Pradesh with 75% open spaces and a 20,000 sq. ft. clubhouse.",
@@ -72,7 +72,7 @@ const jsonLd = {
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "sales",
-        url: "https://madhuigroup.com/contactus",
+        url: "https://livingatmonarch.com/contactus",
       },
     },
     {
@@ -88,8 +88,8 @@ const jsonLd = {
         addressRegion: "Andhra Pradesh",
         addressCountry: "IN",
       },
-      url: "https://madhuigroup.com",
-      image: "https://madhuigroup.com/home/madhu-group-entrance-hero.webp",
+      url: "https://livingatmonarch.com",
+      image: "https://livingatmonarch.com/home/madhu-group-entrance-hero.webp",
       amenityFeature: [
         { "@type": "LocationFeatureSpecification", name: "Clubhouse", value: "20,000 sq. ft." },
         { "@type": "LocationFeatureSpecification", name: "Open Spaces", value: "75% of estate" },
@@ -100,16 +100,16 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://madhuigroup.com/#website",
+      "@id": "https://livingatmonarch.com/#website",
       name: "Monarch by Madhu Group",
-      publisher: { "@id": "https://madhuigroup.com/#org" },
+      publisher: { "@id": "https://livingatmonarch.com/#org" },
       inLanguage: "en-IN",
     },
   ],
 };
 
 export const metadata = {
-  metadataBase: new URL("https://madhuigroup.com"),
+  metadataBase: new URL("https://livingatmonarch.com"),
   title: {
     default: "Monarch by Madhu Group — Luxury Apartments in Mangalagiri",
     template: "%s | Monarch by Madhu Group",
@@ -131,7 +131,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://madhuigroup.com",
+    url: "https://livingatmonarch.com",
     siteName: "Monarch by Madhu Group",
     title: "Monarch by Madhu Group — Luxury Apartments in Mangalagiri",
     description:
@@ -163,7 +163,7 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: "https://madhuigroup.com",
+    canonical: "https://livingatmonarch.com",
   },
 };
 
