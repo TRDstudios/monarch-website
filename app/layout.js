@@ -61,7 +61,7 @@ const jsonLd = {
         url: "https://livingatmonarch.com/madhu-group-logo-navbar.webp",
       },
       description:
-        "Monarch by Madhu Group is a luxury residential development — 567 Vaastu-friendly apartments across 4.9 acres in Mangalagiri, Andhra Pradesh with 75% open spaces and a 20,000 sq. ft. clubhouse.",
+        "Monarch is a luxury residential development — 567 Vaastu-friendly apartments across 4.9 acres in Mangalagiri, Andhra Pradesh with 75% open spaces and a 20,000 sq. ft. clubhouse.",
       address: {
         "@type": "PostalAddress",
         streetAddress: "NH-16, Opp. Happy Resorts, Atmakur",
@@ -77,9 +77,9 @@ const jsonLd = {
     },
     {
       "@type": "ApartmentComplex",
-      name: "Monarch by Madhu Group",
+      name: "Monarch",
       description:
-        "567 Vaastu-friendly luxury apartments across 4.9 acres in Mangalagiri, Andhra Pradesh. Four towers, 15 floors each, 75% open spaces, 20,000 sq. ft. clubhouse. A Madhu Group development.",
+        "567 Vaastu-friendly luxury apartments across 4.9 acres in Mangalagiri, Andhra Pradesh. Four towers, 15 floors each, 75% open spaces, 20,000 sq. ft. clubhouse.",
       numberOfRooms: 567,
       address: {
         "@type": "PostalAddress",
@@ -101,7 +101,7 @@ const jsonLd = {
     {
       "@type": "WebSite",
       "@id": "https://livingatmonarch.com/#website",
-      name: "Monarch by Madhu Group",
+      name: "Monarch",
       publisher: { "@id": "https://livingatmonarch.com/#org" },
       inLanguage: "en-IN",
     },
@@ -111,29 +111,28 @@ const jsonLd = {
 export const metadata = {
   metadataBase: new URL("https://livingatmonarch.com"),
   title: {
-    default: "Monarch by Madhu Group — Luxury Apartments in Mangalagiri",
-    template: "%s | Monarch by Madhu Group",
+    default: "Monarch — Luxury Apartments in Mangalagiri",
+    template: "%s | Monarch",
   },
   description:
-    "567 Vaastu-friendly luxury apartments across 4.9 acres in Mangalagiri, Andhra Pradesh. Four towers, 75% open spaces, 20,000 sq. ft. clubhouse. A Madhu Group development. Schedule your site visit today.",
+    "567 Vaastu-friendly luxury apartments across 4.9 acres in Mangalagiri, Andhra Pradesh. Four towers, 75% open spaces, 20,000 sq. ft. clubhouse. Schedule your site visit today.",
   keywords: [
     "luxury apartments Mangalagiri",
-    "Monarch by Madhu Group",
-    "Madhu Group",
+    "Monarch",
     "Vaastu apartments Andhra Pradesh",
     "gated community Mangalagiri",
     "residential apartments Andhra Pradesh",
     "4.9 acre gated community",
     "567 apartments Mangalagiri",
   ],
-  authors: [{ name: "Madhu Group" }],
-  creator: "Madhu Group",
+  authors: [{ name: "Monarch" }],
+  creator: "Monarch",
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "https://livingatmonarch.com",
-    siteName: "Monarch by Madhu Group",
-    title: "Monarch by Madhu Group — Luxury Apartments in Mangalagiri",
+    siteName: "Monarch",
+    title: "Monarch — Luxury Apartments in Mangalagiri",
     description:
       "567 Vaastu-friendly luxury apartments across 4.9 acres in Mangalagiri, Andhra Pradesh. Four towers, 75% open spaces, 20,000 sq. ft. clubhouse.",
     images: [
@@ -141,13 +140,13 @@ export const metadata = {
         url: "/home/madhu-group-entrance-hero.webp",
         width: 1200,
         height: 630,
-        alt: "Monarch by Madhu Group — Luxury Apartments in Mangalagiri",
+        alt: "Monarch — Luxury Apartments in Mangalagiri",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Monarch by Madhu Group — Luxury Apartments in Mangalagiri",
+    title: "Monarch — Luxury Apartments in Mangalagiri",
     description:
       "567 Vaastu-friendly luxury apartments across 4.9 acres in Mangalagiri, Andhra Pradesh. Schedule your site visit today.",
     images: ["/home/madhu-group-entrance-hero.webp"],
