@@ -3,23 +3,23 @@
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://monarch.madhuigroup.com/#organization",
-      "name": "Madhui Group",
-      "legalName": "Madhui Group",
-      "url": "https://monarch.madhuigroup.com/",
+      "@id": "https://livingatmonarch.com/#organization",
+      "name": "Monarch",
+      "legalName": "Monarch",
+      "url": "https://livingatmonarch.com/",
       "logo": {
         "@type": "ImageObject",
-        "@id": "https://monarch.madhuigroup.com/#logo",
-        "url": "https://monarch.madhuigroup.com/monacrchlogo.png",
-        "caption": "Monarch by Madhui Group"
+        "@id": "https://livingatmonarch.com/#logo",
+        "url": "https://livingatmonarch.com/monacrchlogo.png",
+        "caption": "Monarch"
       },
-      "image": "https://monarch.madhuigroup.com/monacrchlogo.png",
-      "email": "hello@madhuigroup.com",
-      "telephone": "+918712717222",
+      "image": "https://livingatmonarch.com/monacrchlogo.png",
+      "email": "sales1@livingatmonarch.com",
+      "telephone": "+91- 871 271 7222",
       "contactPoint": [
         {
           "@type": "ContactPoint",
-          "telephone": "+918712717222",
+          "telephone": "+91- 871 271 7222",
           "contactType": "sales and customer service",
           "areaServed": "IN",
           "availableLanguage": [
@@ -31,11 +31,11 @@
     },
     {
       "@type": "WebSite",
-      "@id": "https://monarch.madhuigroup.com/#website",
-      "url": "https://monarch.madhuigroup.com/",
-      "name": "Monarch by Madhui Group",
+      "@id": "https://livingatmonarch.com/#website",
+      "url": "https://livingatmonarch.com/",
+      "name": "Monarch",
       "publisher": {
-        "@id": "https://monarch.madhuigroup.com/#organization"
+        "@id": "https://livingatmonarch.com/#organization"
       },
       "inLanguage": "en-IN"
     },
@@ -44,16 +44,16 @@
         "RealEstateAgent",
         "LocalBusiness"
       ],
-      "@id": "https://monarch.madhuigroup.com/#localbusiness",
-      "name": "Monarch by Madhu Group",
-      "url": "https://monarch.madhuigroup.com/",
-      "logo": "https://monarch.madhuigroup.com/monacrchlogo.png",
-      "image": "https://monarch.madhuigroup.com/monacrchlogo.png",
-      "telephone": "+918712717222",
-      "email": "hello@madhuigroup.com",
+      "@id": "https://livingatmonarch.com/#localbusiness",
+      "name": "Monarch",
+      "url": "https://livingatmonarch.com/",
+      "logo": "https://livingatmonarch.com/monacrchlogo.png",
+      "image": "https://livingatmonarch.com/monacrchlogo.png",
+      "telephone": "+91- 871 271 7222",
+      "email": "sales1@livingatmonarch.com",
       "priceRange": "$$$",
       "parentOrganization": {
-        "@id": "https://monarch.madhuigroup.com/#organization"
+        "@id": "https://livingatmonarch.com/#organization"
       },
       "address": {
         "@type": "PostalAddress",
@@ -81,10 +81,10 @@
     },
     {
       "@type": "ApartmentComplex",
-      "@id": "https://monarch.madhuigroup.com/#apartmentcomplex",
+      "@id": "https://livingatmonarch.com/#apartmentcomplex",
       "name": "Monarch",
       "description": "Four towers. One shared vision. Adaptive homes for life available in 2, 3, and 4 BHK, each residence focusing on comfort, natural light, and modern community amenities.",
-      "url": "https://monarch.madhuigroup.com/projects",
+      "url": "https://livingatmonarch.com/projects",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Opposite Happy Resorts, NH-16, Vijayawada–Guntur Highway, Atmakur",
@@ -131,7 +131,7 @@
           "name": "2 BHK Luxury Apartment",
           "description": "Smartly planned compact homes with efficient layouts, modern finishes, and sun-filled living spaces. Flat Main Entrance: East Facing, West Facing.",
           "numberOfRooms": 2,
-          "image": "https://monarch.madhuigroup.com/projects/S1-mobile.webp",
+          "image": "https://livingatmonarch.com/projects/S1-mobile.webp",
           "floorSize": {
             "@type": "QuantitativeValue",
             "minValue": 1072,
@@ -166,7 +166,7 @@
           "name": "3 BHK Premium Residence",
           "description": "Spacious family residences offering generous living areas, dedicated utility space, and elegant interiors. Flat Main Entrance: West Facing.",
           "numberOfRooms": 3,
-          "image": "https://monarch.madhuigroup.com/projects/S2-mobile.webp",
+          "image": "https://livingatmonarch.com/projects/S2-mobile.webp",
           "floorSize": {
             "@type": "QuantitativeValue",
             "minValue": 1645,
@@ -212,53 +212,53 @@
         {
           "@type": "Place",
           "name": "Satavahana + Pallava Tower",
-          "image": "https://monarch.madhuigroup.com/projects/satavahana.webp",
+          "image": "https://livingatmonarch.com/projects/satavahana.webp",
           "description": "Residential tower at Monarch offering premium adaptive apartments."
         },
         {
           "@type": "Place",
           "name": "Chola Tower",
-          "image": "https://monarch.madhuigroup.com/projects/chola.webp",
+          "image": "https://livingatmonarch.com/projects/chola.webp",
           "description": "Residential tower at Monarch offering sun-filled luxury residences."
         },
         {
           "@type": "Place",
           "name": "Vijaya Tower",
-          "image": "https://monarch.madhuigroup.com/projects/vijaya.webp",
+          "image": "https://livingatmonarch.com/projects/vijaya.webp",
           "description": "Residential tower at Monarch with modern architectural finishes."
         },
         {
           "@type": "Place",
           "name": "Vishnu Tower",
-          "image": "https://monarch.madhuigroup.com/projects/vishnu.webp",
+          "image": "https://livingatmonarch.com/projects/vishnu.webp",
           "description": "Residential tower at Monarch designed for spacious family living."
         }
       ]
     },
     {
       "@type": "WebPage",
-      "@id": "https://monarch.madhuigroup.com/#webpage",
-      "url": "https://monarch.madhuigroup.com/",
-      "name": "Monarch by Madhui Group | Premium 2, 3 & 4 BHK Apartments in Mangalagiri",
+      "@id": "https://livingatmonarch.com/#webpage",
+      "url": "https://livingatmonarch.com/",
+      "name": "Monarch | Premium 2, 3 & 4 BHK Apartments in Mangalagiri",
       "description": "Adaptive homes for life offering 2, 3, and 4 BHK apartments located along NH-16 Vijayawada-Guntur Highway, Mangalagiri across 4 magnificent towers.",
       "isPartOf": {
-        "@id": "https://monarch.madhuigroup.com/#website"
+        "@id": "https://livingatmonarch.com/#website"
       },
       "about": {
-        "@id": "https://monarch.madhuigroup.com/#apartmentcomplex"
+        "@id": "https://livingatmonarch.com/#apartmentcomplex"
       },
       "breadcrumb": {
-        "@id": "https://monarch.madhuigroup.com/#breadcrumb"
+        "@id": "https://livingatmonarch.com/#breadcrumb"
       },
       "inLanguage": "en-IN"
     },
     {
       "@type": "Service",
-      "@id": "https://monarch.madhuigroup.com/#service",
+      "@id": "https://livingatmonarch.com/#service",
       "name": "Residential Apartment Sales & Real Estate Development",
       "serviceType": "Property Development & Housing Sales",
       "provider": {
-        "@id": "https://monarch.madhuigroup.com/#organization"
+        "@id": "https://livingatmonarch.com/#organization"
       },
       "areaServed": [
         {
@@ -278,69 +278,69 @@
     },
     {
       "@type": "Article",
-      "@id": "https://monarch.madhuigroup.com/#article",
+      "@id": "https://livingatmonarch.com/#article",
       "headline": "Monarch: Four Towers, One Shared Vision in Mangalagiri",
-      "description": "Discover the architectural vision behind Satavahana, Pallava, Chola, Vijaya, and Vishnu towers at Monarch by Madhui Group.",
-      "image": "https://monarch.madhuigroup.com/monacrchlogo.png",
+      "description": "Discover the architectural vision behind Satavahana, Pallava, Chola, Vijaya, and Vishnu towers at Monarch.",
+      "image": "https://livingatmonarch.com/monacrchlogo.png",
       "author": {
-        "@id": "https://monarch.madhuigroup.com/#organization"
+        "@id": "https://livingatmonarch.com/#organization"
       },
       "publisher": {
-        "@id": "https://monarch.madhuigroup.com/#organization"
+        "@id": "https://livingatmonarch.com/#organization"
       },
-      "mainEntityOfPage": "https://monarch.madhuigroup.com/ourstory"
+      "mainEntityOfPage": "https://livingatmonarch.com/ourstory"
     },
     {
       "@type": "BlogPosting",
-      "@id": "https://monarch.madhuigroup.com/#blogpost",
+      "@id": "https://livingatmonarch.com/#blogpost",
       "headline": "Tower Layouts and Lifestyle Amenities at Monarch Mangalagiri",
       "description": "Explore the premium lifestyle amenities at Monarch including AC Gym, on-site clinic, badminton court, and lush landscape with tot-lot.",
-      "image": "https://monarch.madhuigroup.com/projects/S2-mobile.webp",
+      "image": "https://livingatmonarch.com/projects/S2-mobile.webp",
       "author": {
-        "@id": "https://monarch.madhuigroup.com/#organization"
+        "@id": "https://livingatmonarch.com/#organization"
       },
       "publisher": {
-        "@id": "https://monarch.madhuigroup.com/#organization"
+        "@id": "https://livingatmonarch.com/#organization"
       },
-      "mainEntityOfPage": "https://monarch.madhuigroup.com/projects"
+      "mainEntityOfPage": "https://livingatmonarch.com/projects"
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://monarch.madhuigroup.com/#breadcrumb",
+      "@id": "https://livingatmonarch.com/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "name": "Home",
-          "item": "https://monarch.madhuigroup.com/"
+          "item": "https://livingatmonarch.com/"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Our Story",
-          "item": "https://monarch.madhuigroup.com/ourstory"
+          "item": "https://livingatmonarch.com/ourstory"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Projects",
-          "item": "https://monarch.madhuigroup.com/projects"
+          "item": "https://livingatmonarch.com/projects"
         },
         {
           "@type": "ListItem",
           "position": 4,
           "name": "Gallery",
-          "item": "https://monarch.madhuigroup.com/gallery"
+          "item": "https://livingatmonarch.com/gallery"
         }
       ]
     },
     {
       "@type": "FAQPage",
-      "@id": "https://monarch.madhuigroup.com/#faq",
+      "@id": "https://livingatmonarch.com/#faq",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Where is Monarch by Madhu Group located?",
+          "name": "Where is Monarch located?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Monarch is located Opposite Happy Resorts, NH-16, Vijayawada–Guntur Highway, Atmakur, Mangalagiri, Andhra Pradesh."
@@ -412,10 +412,10 @@
         },
         {
           "@type": "Question",
-          "name": "How can I contact Monarch by Madhu Group for project inquiries?",
+          "name": "How can I contact Monarch for project inquiries?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can contact customer support and sales by phone at +91 8712717222 or via email at hello@madhuigroup.com."
+            "text": "You can contact customer support and sales by phone at +91- 871 271 7222,+91- 871 271 7333 or via email at sales1@livingatmonarch.com,sales2@livingatmonarch.com."
           }
         }
       ]
