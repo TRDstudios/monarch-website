@@ -34,14 +34,18 @@ const contactCards = [
   {
     icon: Headset,
     label: "Call Center",
-    lines: ["+91 98854 24444"],
-    href: "tel:+919885424444",
+    lines: ["+91- 871 271 7222"],
+    href: "tel:+91- 871 271 7222",
+    lines: ["+91- 871 271 7333"],
+    href: "tel:+91- 871 271 7333",
   },
   {
     icon: Mail,
     label: "Email",
-    lines: [" info@livingatmonarch.com"],
-    href: "mailto:info@livingatmonarch.com",
+    lines: [" sales1@livingatmonarch.com"],
+    href: "mailto:sales1@livingatmonarch.com",
+    lines: [" sales2@livingatmonarch.com"],
+    href: "mailto:sales2@livingatmonarch.com",
   },
   {
     icon: Clock3,
