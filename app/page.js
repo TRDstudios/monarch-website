@@ -18,10 +18,10 @@ const TestimonialsSection = dynamic(() => import("@/Components/Home/TestimonalSe
 const GetInTouchSection = dynamic(() => import("@/Components/Home/GetInTouchSection"));
 const HomePageCTA = dynamic(() => import("@/Components/Home/HomePageCTA"));
 export const metadata = {
-  title: "Monarch by Madhu Group — Luxury Apartments in Mangalagiri",
+  title: "Monarch — Luxury Apartments in Mangalagiri",
   description:
     "567 Vaastu-friendly luxury apartments across 4.9 acres in Mangalagiri, Andhra Pradesh. Four towers, 75% open spaces, 20,000 sq. ft. clubhouse. Schedule your site visit today.",
-  alternates: { canonical: "https://madhuigroup.com" },
+  alternates: { canonical: "https://livingatmonarch.com" },
 };
 
 // Server component — enables SSR, streaming, and proper SEO indexing.
@@ -31,7 +31,7 @@ export default function Home() {
     <main className="bg-white">
       {/* h1 is visually hidden but present for SEO — the hero h2 is the visual heading */}
       <h1 className="sr-only">
-        Monarch by Madhu Group — Luxury Apartments in Mangalagiri
+        Monarch— Luxury Apartments in Mangalagiri
       </h1>
       <Hero />
        <HeroStats />
