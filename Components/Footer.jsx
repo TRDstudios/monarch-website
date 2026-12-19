@@ -52,9 +52,12 @@ export default function Footer() {
               />
             </div>
             <p className="text-[15px] lg:text-[16px] md:max-w-[250px] leading-[1.6] text-white">
-             Monarch has 30 years of experience in building communities.
-            </p>
-          </div>
+    A good home gives you space. A great community gives you more.
+
+    Set against green hills in Mangalagiri, Monarch brings the comforts of a private home and the warmth of a shared neighbourhood together.
+
+    There is space for a child’s next game, a grandparent’s quiet moment and a family’s everyday rituals. With open grounds and a clubhouse at its heart, life extends well beyond your front door.            </p>
+              </div>
 
           {Object.entries(footerLinks).map(([heading, links]) => (
             <div key={heading}>

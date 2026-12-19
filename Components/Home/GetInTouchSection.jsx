@@ -362,7 +362,6 @@ export default function GetInTouchSection() {
               placeholder="Tell us about your requirements"
               isrequired
             />
-
             {/* BUTTON */}
             <SubmitButton loading={postContact.isPending}>
               {postContact.isPending
