@@ -6,8 +6,8 @@ export const blogs = [
     date: "December 15, 2026",
     readTime: "4 min read",
     excerpt:
-      "Discover how open spaces, natural ventilation, and modern layouts come together across 4.9 acres to create a calm residential community.",
-    image: "/home/abin1.webp",
+      "Discover how open spaces, natural ventilation, and modern layouts come together across 4.96 acres to create a calm residential community.",
+    image: "/home/entrance.webp",
     content: `
       <h2>Designed Around Everyday Comfort</h2>
       <p>Modern luxury is not just about finishes—it is about how a home feels at every hour of the day. With 75% open space, Monarch ensures abundant daylight and cross-ventilation across every tower.</p>
@@ -29,7 +29,7 @@ export const blogs = [
     readTime: "5 min read",
     excerpt:
       "Explore the connectivity, educational institutions, and infrastructure investments driving long-term value around Atmakur and Mangalagiri.",
-    image: "/home/ab3.webp",
+    image: "/home/dinning.webp",
     content: `
       <h2>Strategic Connectivity</h2>
       <p>Located at the heart of the growth corridor, Atmakur offers seamless access to major highways, healthcare centers, and commercial hubs.</p>
@@ -49,7 +49,7 @@ export const blogs = [
     readTime: "3 min read",
     excerpt:
       "From fitness and wellness zones to social lounges, take a closer look at the amenities crafted for residents of all ages.",
-    image: "/home/abin1.webp",
+    image: "home/gl1.webp",
     content: `
       <h2>Spaces for Wellness and Connection</h2>
       <p>A great clubhouse extends your living room. At Monarch, curated indoor and outdoor amenities make it effortless to unwind after work or host weekend gatherings.</p>
