@@ -25,34 +25,6 @@ import {
 import useFormvalidation from "@/hooks/validations/useFormvalidation";
 import useApi from "@/hooks/useApi";
 
-// const contactCards = [
-//   {
-//     icon: Building2,
-//     label: "Head office",
-//     lines: ["Atmakur, Mangalagiri,", "Andhra Pradesh"],
-//   },
-//   {
-//     icon: Headset,
-//     label: "Call Center",
-//     lines: ["+91- 871 271 7222"],
-//     href: "tel:+91- 871 271 7222",
-//     lines: ["+91- 871 271 7333"],
-//     href: "tel:+91- 871 271 7333",
-//   },
-//   {
-//     icon: Mail,
-//     label: "Email",
-//     lines: [" sales1@livingatmonarch.com"],
-//     href: "mailto:sales1@livingatmonarch.com",
-//     lines: [" sales2@livingatmonarch.com"],
-//     href: "mailto:sales2@livingatmonarch.com",
-//   },
-//   {
-//     icon: Clock3,
-//     label: "Working Hours",
-//     lines: ["Mon–Sat, 10:00AM–", "6:00PM IST"],
-//   },
-// ];
 const contactCards = [
   {
     icon: Building2,
@@ -87,6 +59,7 @@ const contactCards = [
     ],
   },
 ];
+
 export default function GetInTouchSection() {
   const [success, setSuccess] = useState("");
 
@@ -233,83 +206,88 @@ export default function GetInTouchSection() {
                 gap-4
               "
             >
-              {contactCards.map(
-                ({ icon: Icon, label, lines, href }) => {
-                  const Card = href ? "a" : "div";
-
-                  return (
-                    <Card
-                      key={label}
-                      href={href}
+              {contactCards.map(({ icon: Icon, label, items }) => (
+                <div
+                  key={label}
+                  className="
+                    flex
+                    min-h-[126px]
+                    flex-col
+                    rounded-[10px]
+                    border
+                    border-[#E5E5E5]
+                    bg-[#FAFAFA]
+                    p-[15px]
+                    transition-colors
+                    hover:bg-[#F0EEEA]
+                    md:min-h-[166px]
+                  "
+                >
+                  {/* ICON + TITLE */}
+                  <div className="flex items-center gap-[10px]">
+                    <span
                       className="
                         flex
-                        min-h-[126px]
-                        flex-col
+                        h-[32px]
+                        w-[32px]
+                        shrink-0
+                        items-center
+                        justify-center
                         rounded-[10px]
-                        border
-                        border-[#E5E5E5]
-                        bg-[#FAFAFA]
-                        p-[15px]
-                        transition-colors
-                        hover:bg-[#F0EEEA]
-                        md:min-h-[166px]
+                        bg-white
                       "
                     >
-                      {/* ICON + TITLE */}
-                      <div className="flex items-center gap-[10px]">
-                        <span
-                          className="
-                            flex
-                            h-[32px]
-                            w-[32px]
-                            shrink-0
-                            items-center
-                            justify-center
-                            rounded-[10px]
-                            bg-white
-                          "
-                        >
-                          <Icon
-                            size={24}
-                            strokeWidth={1.8}
-                            className="text-primary"
-                          />
-                        </span>
+                      <Icon
+                        size={24}
+                        strokeWidth={1.8}
+                        className="text-primary"
+                      />
+                    </span>
 
-                        <span
-                          className="
-                            text-[16px]
-                            font-medium
-                            leading-[20px]
-                            text-[#2B2B2B]
-                            md:text-[20px]
-                          "
-                        >
-                          {label}
-                        </span>
-                      </div>
+                    <span
+                      className="
+                        text-[16px]
+                        font-medium
+                        leading-[20px]
+                        text-[#2B2B2B]
+                        md:text-[20px]
+                      "
+                    >
+                      {label}
+                    </span>
+                  </div>
 
-                      {/* CARD CONTENT */}
-                      <div
-                        className="
-                          mt-auto
-                          pt-4
-                          text-[13px]
-                          leading-[20px]
-                          text-[#2B2B2B]
-                          md:text-[18px]
-                        "
-                      >
-                        {lines.map((line, index) => (
-                          <div key={`${line}-${index}`}>
-                            {line}
-                          </div>
-                        ))}
-                      </div>
-                    </Card>
-                  );
-                }
-              )}
+                  {/* CARD CONTENT */}
+                  <div
+                    className="
+                      mt-auto
+                      flex
+                      flex-col
+                      pt-4
+                      text-[13px]
+                      leading-[20px]
+                      text-[#2B2B2B]
+                      md:text-[18px]
+                    "
+                  >
+                    {items.map((item, index) =>
+                      item.href ? (
+                        <a
+                          key={`${item.text}-${index}`}
+                          href={item.href}
+                          className="hover:underline"
+                        >
+                          {item.text}
+                        </a>
+                      ) : (
+                        <span key={`${item.text}-${index}`}>
+                          {item.text}
+                        </span>
+                      )
+                    )}
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
 
