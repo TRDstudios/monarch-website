@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 const stats = [
   { value: "150+", label: "Families Already Call It Home" },
   { value: "567", label: "Residences" },
-  { value: "4.9", label: "Acres" },
+  { value: "4.96", label: "Acres" },
   { value: "75%", label: "Open Space" },
   { value: "20,000", label: "sq.ft Clubhouse" },
 ];
