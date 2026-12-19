@@ -24,7 +24,7 @@
 // token below, not a separate mailbox or env vars.
 export const runtime = "nodejs";
 
-const brochureUrl = "https://madhuigroup.com/brochure";
+const brochureUrl = "https://livingatmonarch.com/brochure";
 
 // Same base URL + static site-identification header every other
 // nurexify-infra-be call from this app uses (see utils/axios.js) --

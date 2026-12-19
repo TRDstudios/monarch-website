@@ -25,35 +25,68 @@ import {
 import useFormvalidation from "@/hooks/validations/useFormvalidation";
 import useApi from "@/hooks/useApi";
 
+// const contactCards = [
+//   {
+//     icon: Building2,
+//     label: "Head office",
+//     lines: ["Atmakur, Mangalagiri,", "Andhra Pradesh"],
+//   },
+//   {
+//     icon: Headset,
+//     label: "Call Center",
+//     lines: ["+91- 871 271 7222"],
+//     href: "tel:+91- 871 271 7222",
+//     lines: ["+91- 871 271 7333"],
+//     href: "tel:+91- 871 271 7333",
+//   },
+//   {
+//     icon: Mail,
+//     label: "Email",
+//     lines: [" sales1@livingatmonarch.com"],
+//     href: "mailto:sales1@livingatmonarch.com",
+//     lines: [" sales2@livingatmonarch.com"],
+//     href: "mailto:sales2@livingatmonarch.com",
+//   },
+//   {
+//     icon: Clock3,
+//     label: "Working Hours",
+//     lines: ["Mon–Sat, 10:00AM–", "6:00PM IST"],
+//   },
+// ];
 const contactCards = [
   {
     icon: Building2,
     label: "Head office",
-    lines: ["Atmakur, Mangalagiri,", "Andhra Pradesh"],
+    items: [
+      { text: "Atmakur, Mangalagiri," },
+      { text: "Andhra Pradesh" },
+    ],
   },
   {
     icon: Headset,
     label: "Call Center",
-    lines: ["+91- 871 271 7222"],
-    href: "tel:+91- 871 271 7222",
-    lines: ["+91- 871 271 7333"],
-    href: "tel:+91- 871 271 7333",
+    items: [
+      { text: "+91-871 271 7222", href: "tel:+918712717222" },
+      { text: "+91-871 271 7333", href: "tel:+918712717333" },
+    ],
   },
   {
     icon: Mail,
     label: "Email",
-    lines: [" sales1@livingatmonarch.com"],
-    href: "mailto:sales1@livingatmonarch.com",
-    lines: [" sales2@livingatmonarch.com"],
-    href: "mailto:sales2@livingatmonarch.com",
+    items: [
+      { text: "sales1@livingatmonarch.com", href: "mailto:sales1@livingatmonarch.com" },
+      { text: "sales2@livingatmonarch.com", href: "mailto:sales2@livingatmonarch.com" },
+    ],
   },
   {
     icon: Clock3,
     label: "Working Hours",
-    lines: ["Mon–Sat, 10:00AM–", "6:00PM IST"],
+    items: [
+      { text: "Mon–Sat, 10:00AM–" },
+      { text: "6:00PM IST" },
+    ],
   },
 ];
-
 export default function GetInTouchSection() {
   const [success, setSuccess] = useState("");
 
