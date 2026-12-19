@@ -64,7 +64,7 @@ export default function FourTowersSection() {
             "
           >
             <h2 className="section-heading">
-              Four towers. One shared vision.
+              Five towers. One shared vision.
             </h2>
 
             <button
