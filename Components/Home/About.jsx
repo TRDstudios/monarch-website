@@ -8,7 +8,7 @@ import { useRouter } from "next/navigation";
 const projects = [
   {
     id: 1,
-    image: "/home/abln1.webp",
+    image: "/home/entrance.webp",
     title: "Experience based design for daily life.",
     description:
       "With 150+ families already calling our homes their own, Monarch excels in construction. Our quality and innovation set us apart. We focus on thoughtful planning and sustainable development. Trust us to build lasting spaces.",
@@ -22,7 +22,7 @@ const projects = [
   },
   {
     id: 3,
-    image: "/home/ab3.webp",
+    image: "/home/dinning.webp",
     title: "Designed For Modern Living",
     description:
       "Thoughtfully designed homes crafted with comfort, greenery, and contemporary architecture for every family.",
