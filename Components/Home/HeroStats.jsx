@@ -9,7 +9,6 @@ const stats = [
   { value: "75%", label: "Open Space" },
   { value: "20,000", label: "sq.ft Clubhouse" },
 ];
-
 export default function HeroStats() {
   const statsRef = useRef(null);
   const [hasEnteredView, setHasEnteredView] = useState(false);

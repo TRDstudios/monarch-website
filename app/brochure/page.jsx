@@ -1,14 +1,16 @@
+// const driveFileUrl =
+//   "https://drive.google.com/file/d/1Bb2TYSFmkiotJNHCsUqkYjd81vgD-7s7/view?usp=drive_link";
+// const drivePreviewUrl =
+//   "https://drive.google.com/file/d/1Bb2TYSFmkiotJNHCsUqkYjd81vgD-7s7/preview";
 const driveFileUrl =
-  "https://drive.google.com/file/d/1Bb2TYSFmkiotJNHCsUqkYjd81vgD-7s7/view?usp=drive_link";
+  "https://drive.google.com/file/d/1-vC4nYrmlxRiIp2eotoYMREKoRpXAgby/view?usp=drive_link";
 const drivePreviewUrl =
-  "https://drive.google.com/file/d/1Bb2TYSFmkiotJNHCsUqkYjd81vgD-7s7/preview";
-
+  "https://drive.google.com/file/d/1-vC4nYrmlxRiIp2eotoYMREKoRpXAgby/preview";
 export const metadata = {
   title: "Monarch Project Brochure",
   description: "View the Monarch project brochure.",
   alternates: { canonical: "https://livingatmonarch.com/brochure" },
 };
-
 export default function BrochurePage() {
   return (
     <main className="min-h-screen bg-[#f6f4f1] px-4 pt-32 pb-6 sm:px-6 sm:pt-36 sm:pb-10">
