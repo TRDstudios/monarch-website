@@ -122,7 +122,7 @@ export const metadata = {
     "Vaastu apartments Andhra Pradesh",
     "gated community Mangalagiri",
     "residential apartments Andhra Pradesh",
-    "4.9 acre gated community",
+    "4.96 acre gated community",
     "567 apartments Mangalagiri",
   ],
   authors: [{ name: "Monarch" }],

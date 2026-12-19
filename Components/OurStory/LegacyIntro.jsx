@@ -71,9 +71,11 @@ export default function MadhuGroupLegacy() {
                 ease: [0.22, 1, 0.36, 1],
               }}
               className="max-w-[500px] text-[28px] font-medium leading-[1.15]tracking-[-0.03em] text-[#2B2B2B] sm:text-[32px]md:text-[36px] lg:text-[38px] xl:text-[38px]">
-              Three decades of building
+A good home gives you space. A great community gives you more.
               <br className="hidden sm:block" />
-              with purpose
+Set against green hills in Mangalagiri, Monarch brings the comforts of a private home and the warmth of a shared neighbourhood together.
+               <br className="hidden sm:block" />
+There is space for a child’s next game, a grandparent’s quiet moment and a family’s everyday rituals. With open grounds and a clubhouse at its heart, life extends well beyond your front door.
             </motion.h2>
 
             {/* DESCRIPTION */}

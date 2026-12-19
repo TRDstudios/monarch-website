@@ -61,12 +61,12 @@ const testimonials = [
 
   {
     id: 7,
-    name: "Sridevi J",
+    name: "Srivani J",
     designation: "Resident",
     avatarColor: "#704A4A",
     image: null,
     testimonial:
-      "I've had a wonderful experience at Manjeera Monarch Living. The property offers a perfect blend of comfort, cleanliness, security, and a peaceful living environment. Well-maintained common areas and the overall ambience make it a very pleasant place to live.",
+      "I've had a wonderful experience at Monarch Living. The property offers a perfect blend of comfort, cleanliness, security, and a peaceful living environment. Well-maintained common areas and the overall ambience make it a very pleasant place to live.",
     rating: 5,
     type: "review",
   },
