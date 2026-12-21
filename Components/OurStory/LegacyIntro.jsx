@@ -123,9 +123,9 @@ There is space for a child’s next game, a grandparent’s quiet moment and a f
 Set against green hills in Mangalagiri, Monarch brings the comforts of a private home and the warmth of a shared neighbourhood together.
 
 There is space for a child’s next game, a grandparent’s quiet moment and a family’s everyday rituals. With open grounds and a clubhouse at its heart, life extends well beyond your front door.
-              Monarch has developed residential, commercial, and
+              {/* Monarch has developed residential, commercial, and
               hospitality projects across South India, focusing on planning,
-              execution, and relationships.
+              execution, and relationships. */}
             </motion.p>
 
             {/* =================================================
