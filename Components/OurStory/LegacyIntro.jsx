@@ -150,20 +150,25 @@ There is space for a child’s next game, a grandparent’s quiet moment and a f
               "
             >
               {stats.map((item, index) =>
-                  item.value === "4.96" ? (
-                    <div key={item.label}>
-                      <h3 className="font-goudy text-4xl md:text-5xl">{item.value}</h3>
-                      <p>{item.label}</p>
-                    </div>
-                  ) : (
-                    <StatCounter
-                      key={item.label}
-                      value={item.value}
-                      label={item.label}
-                      delay={index * 150}
-                    />
-                  )
-                )}
+  item.value === "4.96" ? (
+    <div
+      key={item.label}
+      className="flex flex-col items-center justify-center rounded-xl border border-gray-200 bg-white px-6 py-8 text-center"
+    >
+      <h3 className="font-goudy text-4xl md:text-5xl font-normal text-[#1a1a1a]">
+        {item.value}
+      </h3>
+      <p className="mt-2 text-sm text-gray-600">{item.label}</p>
+    </div>
+  ) : (
+    <StatCounter
+      key={item.label}
+      value={item.value}
+      label={item.label}
+      delay={index * 150}
+    />
+  )
+)}
               {/* {stats.map((item, index) => (
                 <StatCounter
                   key={item.label}
