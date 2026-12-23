@@ -158,7 +158,7 @@ There is space for a child’s next game, a grandparent’s quiet moment and a f
       <h3 class="text-[38px] font-medium leading-none tracking-[-0.03em] text-[#2B2B2B]  sm:text-[42px] md:text-[48px] lg:text-[62px] xl:text-[62px]">
         {item.value}
       </h3>
-      <p className="mt-2 text-sm text-[#2b2b2b] text-[18px]">{item.label}</p>
+      <p class=" mt-2 text-center text-[12px] font-medium leading-tight text-[#2B2B2B]  sm:text-[13px] md:text-[15px] lg:text-[18px] xl:text-[18px] ">{item.label}</p>
     </div>
   ) : (
     <StatCounter
