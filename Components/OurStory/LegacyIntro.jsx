@@ -155,7 +155,7 @@ There is space for a child’s next game, a grandparent’s quiet moment and a f
       key={item.label}
       className="flex flex-col items-center justify-center rounded-xl border border-gray-200 bg-[#fafafa] px-6 py-8 text-center"
     >
-      <h3 className="font-[var(--font-host-grotesk)] text-4xl md:text-5xl font-normal text-[#1a1a1a] text-[62px] ">
+      <h3 className="font-[var(--font-host-grotesk)] text-4xl md:text-5xl font-weight: 500 font-normal text-[#1a1a1a] text-[62px]">
         {item.value}
       </h3>
       <p className="mt-2 text-sm text-[#2b2b2b] text-[18px]">{item.label}</p>
