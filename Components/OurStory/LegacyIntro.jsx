@@ -26,7 +26,6 @@ const stats = [
     label: "sq.ft Clubhouse",
   },
 ];
-
 export default function MadhuGroupLegacy() {
   return (
     <section
@@ -150,14 +149,29 @@ There is space for a child’s next game, a grandparent’s quiet moment and a f
                 lg:mt-10
               "
             >
-              {stats.map((item, index) => (
+              {stats.map((item, index) =>
+                  item.value === "4.96" ? (
+                    <div key={item.label}>
+                      <h3 className="font-goudy text-4xl md:text-5xl">{item.value}</h3>
+                      <p>{item.label}</p>
+                    </div>
+                  ) : (
+                    <StatCounter
+                      key={item.label}
+                      value={item.value}
+                      label={item.label}
+                      delay={index * 150}
+                    />
+                  )
+                )}
+              {/* {stats.map((item, index) => (
                 <StatCounter
                   key={item.label}
                   value={item.value}
                   label={item.label}
                   delay={index * 150}
                 />
-              ))}
+              ))} */}
             </div>
           </div>
 
