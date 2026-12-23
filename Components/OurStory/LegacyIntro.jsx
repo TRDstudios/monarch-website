@@ -153,7 +153,7 @@ There is space for a child’s next game, a grandparent’s quiet moment and a f
   item.value === "4.96" ? (
     <div
       key={item.label}
-      className="flex flex-col items-center justify-center rounded-xl border border-gray-200 bg-white px-6 py-8 text-center"
+      className="flex flex-col items-center justify-center rounded-xl border border-gray-200 bg-[#fafafa] px-6 py-8 text-center"
     >
       <h3 className="font-goudy text-4xl md:text-5xl font-normal text-[#1a1a1a]">
         {item.value}
