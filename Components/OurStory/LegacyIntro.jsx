@@ -10,16 +10,20 @@ const stats = [
     label: "Families Already Call It Home",
   },
   {
-    value: "20+",
-    label: "Completed Projects",
+    value: "567",
+    label: "Residences",
   },
   {
-    value: "4M",
-    label: "Sq.ft Delivered",
+    value: "4.96",
+    label: "Acres",
   },
   {
-    value: "12,000",
-    label: "Happy Residences",
+    value: "75%",
+    label: "Open Space",
+  },
+  {
+    value: "20,000",
+    label: "sq.ft Clubhouse",
   },
 ];
 
@@ -109,12 +113,10 @@ There is space for a child’s next game, a grandparent’s quiet moment and a f
                 md:mt-5
                 md:text-[15px]
                 md:leading-[1.7]
-
                 lg:mt-6
                 lg:pb-[50px]
                 lg:text-[18px]
                 lg:leading-[1.65]
-
                 xl:text-[18px]
               "
             >
