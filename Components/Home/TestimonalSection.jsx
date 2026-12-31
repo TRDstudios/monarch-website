@@ -4,11 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Play, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
-
 const testimonials = [
-
-
-
   {
     id: 2,
     name: "Keerthika Modukuri",
@@ -118,7 +114,6 @@ export default function TestimonialsSection() {
       (prev) => (prev - 1 + totalSlides) % totalSlides
     );
   };
-
   /* =====================================================
      AUTO PLAY
   ====================================================== */
