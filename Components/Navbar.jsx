@@ -14,6 +14,7 @@ const NAV_LINKS = [
   { name: "Our Story", href: "/ourstory" },
   { name: "Amenities", href: "/projects" },
   { name: "Gallery", href: "/gallery" },
+  { name: "Contact Us", href: "/contactus" },
 ];
 
 /* =========================
@@ -134,7 +135,8 @@ export default function Navbar() {
 
   const handlePrimarybuttonClick = () => {
     setIsOpen(false);
-    router.push("/contactus");
+    //router.push("/contactus");
+    window.location.href = "https://enquiry.livingatmonarch.com/";
   };
 
   return (
@@ -210,7 +212,7 @@ export default function Navbar() {
               onClick={handlePrimarybuttonClick}
               className="hidden rounded-md bg-[var(--button)] px-5 py-3 text-[18px] text-white lg:block"
             >
-              Contact us
+             Festive Offer ✨
             </button>
 
             {/* =================================================
@@ -291,7 +293,7 @@ export default function Navbar() {
             onClick={handlePrimarybuttonClick}
             className="mt-8 w-full rounded-md bg-[var(--button)] py-3 text-white"
           >
-            Contact us
+           Festive Offer ✨
           </button>
         </motion.div>
       )}
