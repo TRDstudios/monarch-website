@@ -39,7 +39,7 @@ export default function Hero() {
           text-center
           px-5
           pt-10
-          pb-8
+          pb-2
           sm:pt-12
           sm:pb-10
           md:pt-12
