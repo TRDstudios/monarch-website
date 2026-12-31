@@ -32,7 +32,7 @@ export default function Hero() {
             =========================================== */}
 
             <motion.div
-              className="absolute inset-x-0 top-[200px] bottom-0 sm:top-[280px]md:top-[200px]"
+              className="absolute inset-x-0 bottom-0 sm:top-[280px]md:top-[200px]"
               
               initial={{
                 opacity: 0,
