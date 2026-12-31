@@ -41,11 +41,11 @@ export default function Hero() {
           pt-10
           pb-2
           sm:pt-12
-          sm:pb-10
+          sm:pb-5
           md:pt-12
-          md:pb-10
+          md:pb-5
           lg:pt-12
-          lg:pb-12
+          lg:pb-5
           xl:pt-14
         "
       >
