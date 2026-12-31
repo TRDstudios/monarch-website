@@ -13,7 +13,7 @@ const NAV_LINKS = [
   { name: "Home", href: "/" },
   { name: "Our Story", href: "/ourstory" },
   { name: "Amenities", href: "/projects" },
-  { name: "GallerY", href: "/gallery" },
+  { name: "Gallery", href: "/gallery" },
 ];
 
 /* =========================
