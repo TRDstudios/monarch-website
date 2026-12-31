@@ -146,6 +146,7 @@ export default function Hero() {
 
         </div>
       </section>
+
       <ContactModal
         open={openModal}
         onClose={() => setOpenModal(false)}
