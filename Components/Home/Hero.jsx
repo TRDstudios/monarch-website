@@ -106,7 +106,7 @@ export default function Hero() {
           HERO IMAGE (sits cleanly BELOW the buttons)
       =========================================== */}
       <motion.div
-        className="relative w-full aspect-[1535/1068] max-h-[800px] overflow-hidden"
+        className="relative w-full aspect-[1535/1068] max-h-[600px] overflow-hidden"
         initial={{
           opacity: 0,
           scale: 1.08,
