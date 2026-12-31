@@ -63,17 +63,17 @@ export default function Hero() {
         {/* BUTTONS */}
         <motion.div
           className="
-            mt-7
+            mt-2
             flex
             flex-row
             items-center
             justify-center
             gap-2
-            sm:mt-8
+            sm:mt-5
             sm:gap-3
-            md:mt-9
+            md:mt-5
             md:gap-3
-            lg:mt-8
+            lg:mt-5
           "
           initial={{
             opacity: 0,
@@ -106,7 +106,7 @@ export default function Hero() {
           HERO IMAGE (sits cleanly BELOW the buttons)
       =========================================== */}
       <motion.div
-        className="relative w-full aspect-[1535/1068] max-h-[820px] overflow-hidden"
+        className="relative w-full aspect-[1535/1068] max-h-[800px] overflow-hidden"
         initial={{
           opacity: 0,
           scale: 1.08,
